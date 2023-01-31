@@ -1,18 +1,15 @@
 
-# Welcome to the MLWorkshops wiki!
+# Welcome to the Machine Learning Workshops Wiki!
 
 <p><img src="https://github.com/clizarraga-UAD7/MLWorkshops/blob/main/images/HorseStatue.jpeg?raw=true">
 
-
 ***
 
-Here you will find a collection of notes relating to Machine Learning.
+Here you will find an open collection of notes relating to Machine Learning.
 
 * [An Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms).
 * [An Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
 * [An introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
-
-
 
 ***
 
