@@ -16,11 +16,7 @@ Here you will find a collection of notes relating to Machine Learning.
 
 ***
 
-Created: 01-30-2023, 
-
-Updated: 02-01-2023
-
-Carlos Lizárraga.
+Created: 01-30-2023 (C. Lizárraga); Updated: 02-01-2023 (C. Lizárraga).
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
