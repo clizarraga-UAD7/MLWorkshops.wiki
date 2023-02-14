@@ -64,6 +64,20 @@ Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Stati
 - [Support Vector Machine](https://en.wikipedia.org/wiki/Support-vector_machine) | [Examples](https://scikit-learn.org/stable/modules/svm.html) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%2012.jpg)) <br>
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg/555px-Svm_separating_hyperplanes_%28SVG%29.svg.png", width=480>
+***
+
+#### Supervised Learning Evaluation
+
+**Classifier evaluation metrics**:
+* [Precision and Recall](https://en.wikipedia.org/wiki/Precision_and_recall). 
+ * Precision = TP/(TP + FP), is the ratio of the correctly identified positive cases to all the predicted positive cases. 
+ * Recall = TP/(TP + FN), also known as sensitivity, is the ratio of the correctly identified positive cases to all the actual positive cases.
+* [Accuracy](https://en.wikipedia.org/wiki/Evaluation_of_binary_classifiers#Single_metrics).  Accuracy is a statistical measure that is defined as the quotient of correct predictions (both True positives (TP) and True negatives (TN)) made by a classifier divided by the sum of all predictions made by the classifier, including False positives (FP) and False negatives (FN). Accuracy = (TP + TN)/(TP + TN + FP + FN).
+* [F1-score](https://en.wikipedia.org/wiki/F-score). F1 = 2(Precision * Recall)/(Precision + Recall) = 2TP/(2TP + FP + FN).
+* [Area under the curve - AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)  
+* The [Confusion Matrix](https://en.wikipedia.org/wiki/Confusion_matrix), is a specific table layout that allows visualization of the performance of an algorithm
+
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/ConfusionMatrix.png?raw=true", width=480>
 
  
 ***
