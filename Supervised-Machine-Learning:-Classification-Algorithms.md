@@ -65,12 +65,12 @@ Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Stati
 - [Support Vector Machines](https://scikit-learn.org/stable/modules/svm.html#support-vector-machines) <br>
 -  [Naive Bayes](https://scikit-learn.org/stable/modules/naive_bayes.html#naive-bayes)  <br>
 - [Stochastic Gradient Descent](https://scikit-learn.org/stable/modules/sgd.html#stochastic-gradient-descent) <br>
-- [K-Nearest Neighbors](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) <br>
-- [Decision Trees](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) <br>
-- [Random Decision Forest](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
-- [Gradient Boosting](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
-- [LightGBM (Microsoft)](https://github.com/Microsoft/LightGBM)
-- [XGBoost](https://xgboost.readthedocs.io/en/stable/)
+- [K-Nearest Neighbors Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) <br>
+- [Decision Tree Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) <br>
+- [Random Decision Forest Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
+- [Gradient Boosting Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
+- [LightGBM Classifier (Microsoft)](https://github.com/Microsoft/LightGBM)
+- [XGBoost Classifier](https://xgboost.readthedocs.io/en/stable/)
 
 
 
@@ -93,6 +93,17 @@ Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Stati
 
 <p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/ConfusionMatrix.png?raw=true", width=480>
 
+## Sklearn.metrics
+
+The _scikit-learn_ library includes a [large collection of metrics](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics) that can be used for measuring performance of the algorithms. 
+
+* [sklearn.metrics.PrecisionRecallDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.PrecisionRecallDisplay.html)
+* [sklearn.metrics.precision_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_score.html)
+* [sklearn.metrics.recall_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.recall_score.html)
+* [sklearn.metrics.accuracy_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.accuracy_score.html)
+* [sklearn.metrics.f1_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html)
+* [sklearn.metrics.roc_auc_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)
+* [sklearn.metrics.ConfusionMatrixDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ConfusionMatrixDisplay.html)
  
 ***
 
@@ -104,7 +115,7 @@ Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Stati
 ***
 
 Created: 02/09/2023 (C. Lizárraga); 
-Last update: 02/12/2023 (C. Lizárraga)
+Last update: 02/21/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
