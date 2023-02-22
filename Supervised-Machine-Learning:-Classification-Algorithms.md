@@ -76,6 +76,8 @@ Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Stati
 
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg/555px-Svm_separating_hyperplanes_%28SVG%29.svg.png", width=480>
+
+
 ***
 
 #### Supervised Learning Evaluation
