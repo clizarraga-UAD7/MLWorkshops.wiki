@@ -63,14 +63,14 @@ from xgboost.sklearn import XGBClassifier
 Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Statistical_classification): <br>
 - [Logistic Regression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html) <br>
 - [Support Vector Machines](https://scikit-learn.org/stable/modules/svm.html#support-vector-machines) <br>
--  [Naive Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)  <br>
+-  [Naive Bayes](https://scikit-learn.org/stable/modules/naive_bayes.html#naive-bayes)  <br>
 - [Stochastic Gradient Descent](https://scikit-learn.org/stable/modules/sgd.html#stochastic-gradient-descent) <br>
-- [K-Nearest Neighbors](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) <br>
+- [K-Nearest Neighbors](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) <br>
 - [Decision Trees](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) <br>
 - [Random Decision Forest](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
-- [Gradient Boosting Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
-- [LightGBM Classifier(Microsoft)](https://github.com/Microsoft/LightGBM)
-- [XGBoost Classifier](https://xgboost.readthedocs.io/en/stable/)
+- [Gradient Boosting](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
+- [LightGBM (Microsoft)](https://github.com/Microsoft/LightGBM)
+- [XGBoost](https://xgboost.readthedocs.io/en/stable/)
 
 
 
