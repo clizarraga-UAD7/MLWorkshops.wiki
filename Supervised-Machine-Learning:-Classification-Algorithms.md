@@ -4,7 +4,14 @@
 
 ### Scikit-learn: Classification Algorithms.
 
-scikit-learn is a very popular open source machine learning library based on Python. It supports a variety of supervised (regression and classification) and unsupervised learning models.
+scikit-learn is a very popular open-source machine learning library based on Python. It supports a variety of supervised (regression and classification) and unsupervised learning models.
+
+<p><img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*589X2eXJJkatGRG-z-s_oA.png" width=640>
+
+<p><img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*SS51laVNAHEXIcJDyHk3iw.png" width=640>
+
+[Image credits: Jorge Leonel. Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
+
 
 One list of 10 classification algorithms from Scikit-Learn, that we need to consider.
 
@@ -54,19 +61,26 @@ from xgboost.sklearn import XGBClassifier
 
 **Classification**. Classification is an algorithm for predicting to which set of items, classes or categories an object belongs to.
 Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Statistical_classification): <br>
-- [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning) | [Examples](https://scikit-learn.org/stable/modules/tree.html)  <br>
-- [Gaussian Process Classifier]()
-- [K-Nearest Neighbors](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) | [Examples](https://scikit-learn.org/stable/modules/neighbors.html) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%207.jpg))<br>
-- [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression). 
--  [Naive Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier) | [Examples](https://scikit-learn.org/stable/modules/naive_bayes.html) <br>
--  [Perceptron](https://en.wikipedia.org/wiki/Perceptron) | [Examples](https://scikit-learn.org/stable/modules/neural_networks_supervised.html) <br> 
-- [Random Forest](https://en.wikipedia.org/wiki/Random_forest) | [Example](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) <br>
-- [Support Vector Machine](https://en.wikipedia.org/wiki/Support-vector_machine) | [Examples](https://scikit-learn.org/stable/modules/svm.html) ([Infograph](https://github.com/Avik-Jain/100-Days-Of-ML-Code/raw/master/Info-graphs/Day%2012.jpg)) <br>
+- [Logistic Regression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html) <br>
+- [Support Vector Machines](https://scikit-learn.org/stable/modules/svm.html#support-vector-machines) <br>
+-  [Naive Bayes](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)  <br>
+- [Stochastic Gradient Descent](https://scikit-learn.org/stable/modules/sgd.html#stochastic-gradient-descent) <br>
+- [K-Nearest Neighbors](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm) <br>
+- [Decision Trees](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) <br>
+- [Random Decision Forest](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
+- [Gradient Boosting Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
+- [LightGBM Classifier(Microsoft)](https://github.com/Microsoft/LightGBM)
+- [XGBoost Classifier](https://xgboost.readthedocs.io/en/stable/)
+
+
+
 
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg/555px-Svm_separating_hyperplanes_%28SVG%29.svg.png", width=480>
 ***
 
 #### Supervised Learning Evaluation
+
+<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/MLProcess.png" width=840>
 
 **Classifier evaluation metrics**:
 * [Precision and Recall](https://en.wikipedia.org/wiki/Precision_and_recall). 
