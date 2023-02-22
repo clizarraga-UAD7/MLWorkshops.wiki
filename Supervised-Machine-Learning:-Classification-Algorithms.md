@@ -95,7 +95,7 @@ Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Stati
 
 ## Sklearn.metrics
 
-The _scikit-learn_ library includes a [large collection of metrics](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics) that can be used for measuring performance of the algorithms. 
+The _scikit-learn_ library includes a [large collection of classification metrics](https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics) that can be used for measuring the performance of the algorithms. 
 
 * [sklearn.metrics.PrecisionRecallDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.PrecisionRecallDisplay.html)
 * [sklearn.metrics.precision_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_score.html)
