@@ -107,10 +107,17 @@ The _scikit-learn_ library includes a [large collection of classification metric
  
 ***
 
+### Jupyter Notebook Example
+
+Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/Notebooks/blob/main/MLClassificationAlgorithms.ipynb).
+
+***
+
 ## References
 
 * [Scikit-learn cheat sheet: methods for classification & regression](https://www.educative.io/blog/scikit-learn-cheat-sheet-classification-regression-methods). Aman Anand.
 * [10 Classification Methods from Scikit-learn we should know](https://cprosenjit.medium.com/10-classification-methods-from-scikit-learn-we-should-know-40c03ab8b077). Prosenjit Chakraborty.
+* [Top 6 Machine Learning Algorithms for Classification](https://towardsdatascience.com/top-machine-learning-algorithms-for-classification-2197870ff501). Destin Gong. Towards Data Science, Medium.
 
 ***
 
