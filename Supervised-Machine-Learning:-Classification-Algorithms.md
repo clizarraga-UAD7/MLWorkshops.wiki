@@ -4,7 +4,7 @@
 
 ### Scikit-learn: Classification Algorithms.
 
-scikit-learn is a very popular open-source machine learning library based on Python. It supports a variety of supervised (regression and classification) and unsupervised learning models.
+Scikit-learn is a very popular open-source machine learning library based on Python. It supports a variety of supervised (regression and classification) and unsupervised learning models.
 
 <p><img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*589X2eXJJkatGRG-z-s_oA.png" width=640>
 
