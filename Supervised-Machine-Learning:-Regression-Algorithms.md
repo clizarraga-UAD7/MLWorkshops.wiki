@@ -12,21 +12,36 @@ Scikit-learn is a very popular open-source machine-learning library based on Pyt
 [Image credits: Jorge Leonel. Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
 
 
-One list of 10 classification algorithms from Scikit-Learn, that we need to consider.
+One list of 10 regression algorithms from Scikit-Learn, that we need to consider.
 
-1. [Logistics Regression](https://en.wikipedia.org/wiki/Logistic_regression)
+1. [Linear Regression](https://en.wikipedia.org/wiki/Linear_regression)
+```
+from sklearn.linear_model import LinearRegression
+```
+
+2. [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression)
 ```
 from sklearn.linear_model import LogisticRegression
 ```
-2. [Support Vector Machine](https://en.wikipedia.org/wiki/Support_vector_machine)
+
+3. [Support Vector Machine Regression](https://en.wikipedia.org/wiki/Support_vector_machine)
 ```
-from sklearn.svm import SVC
+from sklearn.svm import SVR
 ```
-3. [Naives Bayes (Gaussian Multinomial)](https://en.wikipedia.org/wiki/Naive_Bayes_classifier)
+
+4. [Bayesian Ridge Regression](https://en.wikipedia.org/wiki/Bayesian_linear_regression)
 ```
-from sklearn.naive_bayes import GaussianNB
-from sklearn.naive_bayes import MultinomialNB
+from sklearn.linear_model import BayesianRidge
 ```
+
+5. [Polynomial Regression](https://en.wikipedia.org/wiki/Polynomial_regression)
+```
+from sklearn.preprocessing import PolynomialFeatures
+```
+
+
+
+
 4. [Stochastic Gradient Descent Classifier](https://en.wikipedia.org/wiki/Stochastic_gradient_descent)
 ```
 from sklearn.linear_model import SGDClassifier
