@@ -3,7 +3,7 @@
 
 ### Scikit-learn: Regression Algorithms.
 
-Scikit-learn is a very popular open-source machine-learning library based on Python. It supports a variety of supervised (regression and classification) and unsupervised learning models.
+[Scikit-learn](https://scikit-learn.org/stable/index.html) is a very popular open-source machine-learning library based on Python. It supports a variety of [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning) (regression and classification) and [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning) models.
 
 <p><img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*589X2eXJJkatGRG-z-s_oA.png" width=640>
 
@@ -12,73 +12,87 @@ Scikit-learn is a very popular open-source machine-learning library based on Pyt
 [Image credits: Jorge Leonel. Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
 
 
-One list of 10 regression algorithms from Scikit-Learn, that we need to consider.
+One list of 10 [regression algorithms](https://en.wikipedia.org/wiki/Regression_analysis) from [Scikit-Learn](https://scikit-learn.org/stable/index.html), that we need to consider.
 
-1. [Linear Regression](https://en.wikipedia.org/wiki/Linear_regression)
+1. [Linear Regression(Ordinary Least Squares)](https://en.wikipedia.org/wiki/Linear_regression)
 ```
 from sklearn.linear_model import LinearRegression
 ```
 
-2. [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression)
+2. [Stochastic Gradient Descent Regressor](https://en.wikipedia.org/wiki/Stochastic_gradient_descent)
 ```
-from sklearn.linear_model import LogisticRegression
-```
-
-3. [Support Vector Machine Regression](https://en.wikipedia.org/wiki/Support_vector_machine)
-```
-from sklearn.svm import SVR
+from sklearn.linear_model import SGDRegressor
 ```
 
-4. [Bayesian Ridge Regression](https://en.wikipedia.org/wiki/Bayesian_linear_regression)
-```
-from sklearn.linear_model import BayesianRidge
-```
 
-5. [Polynomial Regression](https://en.wikipedia.org/wiki/Polynomial_regression)
+3. [Polynomial Regression](https://en.wikipedia.org/wiki/Polynomial_regression)
 ```
 from sklearn.preprocessing import PolynomialFeatures
 ```
 
 
-
-
-4. [Stochastic Gradient Descent Classifier](https://en.wikipedia.org/wiki/Stochastic_gradient_descent)
+4. [Ridge Regression](https://en.wikipedia.org/wiki/Ridge_regression)
 ```
-from sklearn.linear_model import SGDClassifier
-```
-5. [KNN (k-nearest neighbor)](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)
-```
-from sklearn.neighbors import KNeighborsClassifier
-```
-6. [Decision Tree Learning](https://en.wikipedia.org/wiki/Decision_tree_learning)
-```
-from sklearn.tree import DecisionTreeClassifier
-```
-7. [Random Decision Forest](https://en.wikipedia.org/wiki/Random_forest)
-```
-from sklearn.ensemble import RandomForestClassifier
-```
-8. [Gradient Boosting Classifier](https://en.wikipedia.org/wiki/Gradient_boosting)
-```
-from sklearn.ensemble import GradientBoostingClassifier
-```
-9. [LightGBM Classifier](https://en.wikipedia.org/wiki/LightGBM)
-```
-from lightgbm import LGBMClassifier
-```
-10. [XGBoost Classifier](https://en.wikipedia.org/wiki/XGBoost)
-```
-from xgboost.sklearn import XGBClassifier
+from sklearn.linear_model import Ridge
 ```
 
 
+5. [Lasso Regression](https://en.wikipedia.org/wiki/Lasso_(statistics))
+```
+from sklearn import.linear_model import Lasso
+```
 
-**Classification**. Classification is an algorithm for predicting to which set of items, classes or categories an object belongs to.
-Some examples of [Classification algorithms](https://en.wikipedia.org/wiki/Statistical_classification): <br>
-- [Logistic Regression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html) <br>
+
+6. [Elastic Net](https://en.wikipedia.org/wiki/Elastic_net_regularization)
+```
+from sklearn.linear_model import ElasticNet
+```
+
+
+7. [Logistic Regression](https://en.wikipedia.org/wiki/Logistic_regression)
+```
+from sklearn.linear_model import LogisticRegression
+```
+
+
+8. [Support Vector Machine Regression](https://en.wikipedia.org/wiki/Support_vector_machine)
+```
+from sklearn.svm import SVR
+```
+
+9. [Decision Tree Learning](https://en.wikipedia.org/wiki/Decision_tree_learning)
+```
+from sklearn.tree import DecisionTreeRegressor()
+```
+
+10. [Random Decision Forest](https://en.wikipedia.org/wiki/Random_forest)
+```
+from sklearn.ensemble import RandomForestRegressor
+```
+
+11. [KNN (k-nearest neighbor)](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)
+```
+from sklearn.neighbors import KNeighborsRegressor
+```
+
+****
+
+**Regression**. [Regression](https://en.wikipedia.org/wiki/Regression_analysis) is predicting a continuous-valued attribute associated with an object.
+Some examples of [Regression algorithms](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning) included in [Scikit-Learn](https://scikit-learn.org/stable/index.html): <br>
+- [Linear Regression (Ordinary Least Squares)](https://scikit-learn.org/stable/modules/linear_model.html#ordinary-least-squares)
+- [Stochastic Gradient Descent](https://scikit-learn.org/stable/modules/sgd.html#regression) <br>
+- [Polynomial Regression](https://scikit-learn.org/stable/modules/linear_model.html#polynomial-regression-extending-linear-models-with-basis-functions) <br>
+- [Ridge Regression](https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression-and-classification) <br>
+- [Lasso Regression](https://scikit-learn.org/stable/modules/linear_model.html#lasso) <br>
+- [Elastic Net](https://scikit-learn.org/stable/modules/linear_model.html#elastic-net) <br>
+- [Logistic Regression](https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression) <br>
+- []() <br>
+- []() <br>
+
+
 - [Support Vector Machines](https://scikit-learn.org/stable/modules/svm.html#support-vector-machines) <br>
 -  [Naive Bayes](https://scikit-learn.org/stable/modules/naive_bayes.html#naive-bayes)  <br>
-- [Stochastic Gradient Descent](https://scikit-learn.org/stable/modules/sgd.html#stochastic-gradient-descent) <br>
+
 - [K-Nearest Neighbors Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) <br>
 - [Decision Tree Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) <br>
 - [Random Decision Forest Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
