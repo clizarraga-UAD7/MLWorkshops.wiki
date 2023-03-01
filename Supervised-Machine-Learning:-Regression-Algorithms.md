@@ -85,25 +85,13 @@ Some examples of [Regression algorithms](https://scikit-learn.org/stable/supervi
 - [Ridge Regression](https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression-and-classification) <br>
 - [Lasso Regression](https://scikit-learn.org/stable/modules/linear_model.html#lasso) <br>
 - [Elastic Net](https://scikit-learn.org/stable/modules/linear_model.html#elastic-net) <br>
-- [Logistic Regression](https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression) <br>
-- []() <br>
-- []() <br>
+- [Logistic Regression](https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression) <be>
+- [Support Vector Machines Regressor](https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVR.html#sklearn.svm.SVR) <be>
+- [Decision Tree Regressor](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html#sklearn.tree.DecisionTreeRegressor) <br>
+- [Random Forest Regressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html#sklearn.ensemble.RandomForestRegressor) <br>
+- [K-Nearest Neighbors Regressor](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsRegressor.html#sklearn.neighbors.KNeighborsRegressor) <br>
 
-
-- [Support Vector Machines](https://scikit-learn.org/stable/modules/svm.html#support-vector-machines) <br>
--  [Naive Bayes](https://scikit-learn.org/stable/modules/naive_bayes.html#naive-bayes)  <br>
-
-- [K-Nearest Neighbors Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) <br>
-- [Decision Tree Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) <br>
-- [Random Decision Forest Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
-- [Gradient Boosting Classifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingClassifier.html)
-- [LightGBM Classifier (Microsoft)](https://github.com/Microsoft/LightGBM)
-- [XGBoost Classifier](https://xgboost.readthedocs.io/en/stable/)
-
-
-
-
-<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg/555px-Svm_separating_hyperplanes_%28SVG%29.svg.png", width=480>
+<p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Polyreg_scheffe.svg/640px-Polyreg_scheffe.svg.png", width=480>
 
 
 ***
@@ -112,28 +100,25 @@ Some examples of [Regression algorithms](https://scikit-learn.org/stable/supervi
 
 <p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/MLProcess.png" width=840>
 
-**Classifier evaluation metrics**:
-* [Precision and Recall](https://en.wikipedia.org/wiki/Precision_and_recall). 
- * Precision = TP/(TP + FP), is the ratio of the correctly identified positive cases to all the predicted positive cases. 
- * Recall = TP/(TP + FN), also known as sensitivity, is the ratio of the correctly identified positive cases to all the actual positive cases.
-* [Accuracy](https://en.wikipedia.org/wiki/Evaluation_of_binary_classifiers#Single_metrics).  Accuracy is a statistical measure that is defined as the quotient of correct predictions (both True positives (TP) and True negatives (TN)) made by a classifier divided by the sum of all predictions made by the classifier, including False positives (FP) and False negatives (FN). Accuracy = (TP + TN)/(TP + TN + FP + FN).
-* [F1-score](https://en.wikipedia.org/wiki/F-score). F1 = 2(Precision * Recall)/(Precision + Recall) = 2TP/(2TP + FP + FN).
-* [Area under the curve - AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)  
-* The [Confusion Matrix](https://en.wikipedia.org/wiki/Confusion_matrix), is a specific table layout that allows visualization of the performance of an algorithm
+**Regression metrics**:
+* [R squared or coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination)
+* [Mean squared error (MSE)](https://en.wikipedia.org/wiki/Mean_squared_error)
+* [Root-mean-squared error (RMSE)](https://en.wikipedia.org/wiki/Root-mean-square_deviation)
+* [Sum of squares residuals (SSR)](https://en.wikipedia.org/wiki/Residual_sum_of_squares)
+* [Mean absolute error (MAE)](https://en.wikipedia.org/wiki/Mean_absolute_error)
 
-<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/ConfusionMatrix.png?raw=true", width=480>
 
 ## Sklearn.metrics
 
-The _scikit-learn_ library includes a [large collection of classification metrics](https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics) that can be used for measuring the performance of the algorithms. 
+The _scikit-learn_ library includes a [large collection of regression metrics](https://scikit-learn.org/stable/modules/model_evaluation.html#regression-metrics that can be used for measuring the performance of the algorithms. 
 
-* [sklearn.metrics.PrecisionRecallDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.PrecisionRecallDisplay.html)
-* [sklearn.metrics.precision_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_score.html)
-* [sklearn.metrics.recall_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.recall_score.html)
-* [sklearn.metrics.accuracy_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.accuracy_score.html)
-* [sklearn.metrics.f1_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html)
-* [sklearn.metrics.roc_auc_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)
-* [sklearn.metrics.ConfusionMatrixDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ConfusionMatrixDisplay.html)
+* [sklearn.metrics.mean_squared_error](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html#sklearn.metrics.mean_squared_error)
+* [sklearn.metrics.mean_absolute_error](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html#sklearn.metrics.mean_absolute_error)
+* [sklearn.metrics.r2_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html#sklearn.metrics.r2_score)
+* [sklearn.metrics.explained_variance_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.explained_variance_score.html#sklearn.metrics.explained_variance_score)
+* [sklearn.metrics.mean_pinball_loss](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_pinball_loss.html#sklearn.metrics.mean_pinball_loss)
+* [sklearn.metrics.d2_pinball_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.d2_pinball_score.html#sklearn.metrics.d2_pinball_score)
+* [sklearn.metrics.d2_absolute_error_score](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.d2_absolute_error_score.html#sklearn.metrics.d2_absolute_error_score)
  
 ***
 
@@ -146,8 +131,9 @@ Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/M
 ## References
 
 * [Scikit-learn cheat sheet: methods for classification & regression](https://www.educative.io/blog/scikit-learn-cheat-sheet-classification-regression-methods). Aman Anand.
-* [10 Classification Methods from Scikit-learn we should know](https://cprosenjit.medium.com/10-classification-methods-from-scikit-learn-we-should-know-40c03ab8b077). Prosenjit Chakraborty.
-* [Top 6 Machine Learning Algorithms for Classification](https://towardsdatascience.com/top-machine-learning-algorithms-for-classification-2197870ff501). Destin Gong. Towards Data Science, Medium.
+* [Learn regression algorithms using Python and scikit-learn](https://developer.ibm.com/learningpaths/learning-path-machine-learning-for-developers/learn-regression-algorithms/). IBM Developer.
+* [7 of the Most Used Regression Algorithms and How to Choose the Right One](https://towardsdatascience.com/7-of-the-most-commonly-used-regression-algorithms-and-how-to-choose-the-right-one-fc3c8890f9e3). Dominik Polzer. Towards Data Science, Medium.
+* [Regression Analysis in Machine learning](https://www.javatpoint.com/regression-analysis-in-machine-learning). Java T Point.
 
 ***
 
