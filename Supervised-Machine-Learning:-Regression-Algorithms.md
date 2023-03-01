@@ -7,7 +7,6 @@
 
 <p><img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*589X2eXJJkatGRG-z-s_oA.png" width=640>
 
-<p><img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*SS51laVNAHEXIcJDyHk3iw.png" width=640>
 
 [Image credits: Jorge Leonel. Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
 
@@ -98,7 +97,6 @@ Some examples of [Regression algorithms](https://scikit-learn.org/stable/supervi
 
 #### Supervised Learning Evaluation
 
-<p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/MLProcess.png" width=840>
 
 **Regression metrics**:
 * [R squared or coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination)
