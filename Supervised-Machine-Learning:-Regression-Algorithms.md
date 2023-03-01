@@ -110,7 +110,7 @@ Some examples of [Regression algorithms](https://scikit-learn.org/stable/supervi
 
 ## Sklearn.metrics
 
-The _scikit-learn_ library includes a [large collection of regression metrics](https://scikit-learn.org/stable/modules/model_evaluation.html#regression-metrics that can be used for measuring the performance of the algorithms. 
+The _scikit-learn_ library includes a [large collection of regression metrics](https://scikit-learn.org/stable/modules/model_evaluation.html#regression-metrics) that can be used for measuring the performance of the algorithms. 
 
 * [sklearn.metrics.mean_squared_error](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html#sklearn.metrics.mean_squared_error)
 * [sklearn.metrics.mean_absolute_error](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html#sklearn.metrics.mean_absolute_error)
