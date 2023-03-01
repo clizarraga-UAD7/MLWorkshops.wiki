@@ -131,6 +131,7 @@ Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/M
 ## References
 
 * [Scikit-learn cheat sheet: methods for classification & regression](https://www.educative.io/blog/scikit-learn-cheat-sheet-classification-regression-methods). Aman Anand.
+* [A Beginner’s Guide to Regression Analysis in Machine Learning](https://towardsdatascience.com/a-beginners-guide-to-regression-analysis-in-machine-learning-8a828b491bbf). Aqeel Anwar. Towards Data Science, Medium.
 * [Learn regression algorithms using Python and scikit-learn](https://developer.ibm.com/learningpaths/learning-path-machine-learning-for-developers/learn-regression-algorithms/). IBM Developer.
 * [7 of the Most Used Regression Algorithms and How to Choose the Right One](https://towardsdatascience.com/7-of-the-most-commonly-used-regression-algorithms-and-how-to-choose-the-right-one-fc3c8890f9e3). Dominik Polzer. Towards Data Science, Medium.
 * [Regression Analysis in Machine learning](https://www.javatpoint.com/regression-analysis-in-machine-learning). Java T Point.
