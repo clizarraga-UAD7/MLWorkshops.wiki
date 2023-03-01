@@ -9,7 +9,8 @@ Available Resources on Machine Learning.
 
 ***
 
-[Visit the Digital Library](https://github.com/ua-data7/LearningResources/wiki)
+* [Visit the Digital Library](https://github.com/ua-data7/LearningResources/wiki)
+* [Machine Learning Resources](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning)
 
 ***
 
