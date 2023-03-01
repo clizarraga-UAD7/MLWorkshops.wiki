@@ -124,7 +124,7 @@ The _scikit-learn_ library includes a [large collection of regression metrics](h
 
 ### Jupyter Notebook Example
 
-Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/MLClassificationAlgorithms.ipynb).
+Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/MLRegressionAlgorithms.ipynb).
 
 ***
 
@@ -138,8 +138,8 @@ Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/M
 
 ***
 
-Created: 02/09/2023 (C. Lizárraga); 
-Last update: 02/21/2023 (C. Lizárraga)
+Created: 02/22/2023 (C. Lizárraga); 
+Last update: 03/01/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
