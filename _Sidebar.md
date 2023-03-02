@@ -1,3 +1,4 @@
+[Home](https://github.com/clizarraga-UAD7/MLWorkshops/wiki)
 
 Available Resources on Machine Learning.
 
@@ -9,7 +10,8 @@ Available Resources on Machine Learning.
 
 ***
 
-* [Visit the Digital Library](https://github.com/ua-data7/LearningResources/wiki)
+* [Python & General Tools for Data Science Resources](https://github.com/clizarraga-UAD7/Workshops/wiki)
+* [A Data Science Digital Library](https://github.com/ua-data7/LearningResources/wiki)
 * [Machine Learning Resources](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning)
 
 ***
