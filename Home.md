@@ -5,7 +5,21 @@
 
 ***
 
-Here you will find an open collection of notes relating to Machine Learning.
+#### Description
+
+The [Scikit-learn library](https://scikit-learn.org/stable/) includes a collection of algorithms for building [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning) models that are used to make predictions. 
+
+Classical Machine Learning refers to three paradigms of learning processes: [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning), [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning) and [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning). 
+
+### Learning goals
+
+* Identify the Machine Learning modeling process.
+* Classify the main [Classification algorithms](https://en.wikipedia.org/wiki/Statistical_classification), for identifying categories of objects.
+* Describe the main [Regression algorithms](https://en.wikipedia.org/wiki/Regression_analysis), for predicting numerical values. 
+* Identify the main [Clustering algorithms](https://en.wikipedia.org/wiki/Cluster_analysis), for grouping objects automatically.
+* Recognize the main [Dimensionality reduction algorithms](https://en.wikipedia.org/wiki/Dimensionality_reduction), for reducing the number of variables in a multidimensional experiment.
+
+#### Topics
 
 * [An Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms).
 * [An Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
@@ -16,7 +30,7 @@ Here you will find an open collection of notes relating to Machine Learning.
 
 ***
 
-Created: 01-30-2023 (C. Lizárraga); Updated: 03-01-2023 (C. Lizárraga).
+Created: 01-16-2023 (C. Lizárraga); Updated: 03-09-2023 (C. Lizárraga).
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
