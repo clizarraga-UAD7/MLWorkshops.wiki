@@ -128,6 +128,7 @@ Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/M
 
 ## References
 
+* [Introduction to Machine Learning with Scikit-Learn](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/index.html). Carpentries lesson.
 * [Scikit-learn cheat sheet: methods for classification & regression](https://www.educative.io/blog/scikit-learn-cheat-sheet-classification-regression-methods). Aman Anand.
 * [A Beginner’s Guide to Regression Analysis in Machine Learning](https://towardsdatascience.com/a-beginners-guide-to-regression-analysis-in-machine-learning-8a828b491bbf). Aqeel Anwar. Towards Data Science, Medium.
 * [Learn regression algorithms using Python and scikit-learn](https://developer.ibm.com/learningpaths/learning-path-machine-learning-for-developers/learn-regression-algorithms/). IBM Developer.
