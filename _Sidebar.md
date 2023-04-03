@@ -7,6 +7,7 @@ Available Resources on Machine Learning.
 * [An introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
 * [Supervised Machine Learning: Classification Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Supervised-Machine-Learning:-Classification-Algorithms)
 * [Supervised Machine Learning: Regression Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Supervised-Machine-Learning:-Regression-Algorithms)
+* [Unsupervised Machine Learning: Clustering Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Clustering-Algorithms)
 
 ***
 
