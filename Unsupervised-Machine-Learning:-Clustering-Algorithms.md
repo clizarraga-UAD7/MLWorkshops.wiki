@@ -54,6 +54,10 @@ Using Scikit-learn clustering algorithms:
 
 ***
 
+[**Please see Jupyter Notebook Example**](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/MLClusteringAlgorithms.ipynb)
+
+***
+
 ## References
 
 * [Scikit-Learn Clustering Documentation](https://scikit-learn.org/stable/modules/clustering.html#)
