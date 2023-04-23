@@ -8,6 +8,7 @@ Available Resources on Machine Learning.
 * [Supervised Machine Learning: Classification Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Supervised-Machine-Learning:-Classification-Algorithms)
 * [Supervised Machine Learning: Regression Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Supervised-Machine-Learning:-Regression-Algorithms)
 * [Unsupervised Machine Learning: Clustering Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Clustering-Algorithms)
+* [Unsupervised Machine Learning: Dimensionality Reduction](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Dimensionality-Reduction)
 
 ***
 
