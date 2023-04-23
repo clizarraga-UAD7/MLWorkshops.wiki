@@ -25,6 +25,29 @@ The choice of which algorithm to use depends on the specific application. For ex
 
 ***
 
+To use scikit-learn for dimensionality reduction, import libraries, load data, choose an algorithm, fit it to the data, transform the data, and evaluate the results.
+
+For example: 
+```
+import numpy as np
+from sklearn.decomposition import PCA
+
+# Load the data
+data = np.loadtxt('data.csv', delimiter=',')
+
+# Choose a dimensionality reduction algorithm
+pca = PCA(n_components=2)
+
+# Fit the algorithm to the data
+pca.fit(data)
+
+# Transform the data
+reduced_data = pca.transform(data)
+
+# Evaluate the results
+print('The explained variance ratio is:', pca.explained_variance_ratio_)
+```
+
 ***
 
 Created: 04/23/2023 (C. Lizárraga); 
