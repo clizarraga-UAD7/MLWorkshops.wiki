@@ -24,3 +24,14 @@ Sparse principal component analysis (SPCA) is a dimensionality reduction algorit
 The choice of which algorithm to use depends on the specific application. For example, PCA is a good choice for applications where the data is linearly correlated, while LDA is a good choice for applications where the data is not linearly correlated.
 
 ***
+
+***
+
+Created: 04/23/2023 (C. Lizárraga); 
+Last update: 04/24/2023 (C. Lizárraga)
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
+
