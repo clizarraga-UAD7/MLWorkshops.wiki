@@ -50,6 +50,14 @@ print('The explained variance ratio is:', pca.explained_variance_ratio_)
 
 ***
 
+## References
+
+* [Scikit-Learn Dimensionality Reduction Documentation](https://scikit-learn.org/stable/modules/decomposition.html#decompositions)
+* [Introduction to Machine Learning with Scikit-Learn](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/index.html). Carpentries lesson. 
+* [6 Dimensionality Reduction Algorithms With Python](https://machinelearningmastery.com/dimensionality-reduction-algorithms-with-python/). Jason Brownlee. Machine Learning Mastery.
+
+***
+
 Created: 04/23/2023 (C. Lizárraga); 
 Last update: 04/24/2023 (C. Lizárraga)
 
