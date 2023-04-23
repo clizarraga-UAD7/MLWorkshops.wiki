@@ -1,0 +1,26 @@
+## Unsupervised Machine Learning
+
+## Sciki-Learn: Dimensionality Reduction
+
+<img src="https://i.stack.imgur.com/bDFtz.png" width=640>
+
+***
+
+
+[Unsupervised machine learning](https://en.wikipedia.org/wiki/Unsupervised_learning) [dimensionality reduction](https://en.wikipedia.org/wiki/Dimensionality_reduction) is a technique that reduces the number of dimensions in a dataset without the need for labels, and can be useful for [visualization](https://en.wikipedia.org/wiki/Data_and_information_visualization), [data compression](https://en.wikipedia.org/wiki/Data_compression), and [machine learning](https://en.wikipedia.org/wiki/Machine_learning).
+
+***
+
+Some of the most popular [dimensionality reduction algorithms](https://scikit-learn.org/stable/modules/decomposition.html#decompositions) included in [scikit-learn](https://scikit-learn.org/stable/index.html) are:
+
+* [Principal component analysis (PCA)](https://scikit-learn.org/stable/modules/decomposition.html#principal-component-analysis-pca) is a linear dimensionality reduction algorithm that projects data points onto a lower-dimensional subspace that preserves as much of the variance of the data as possible.
+* [Linear and Quadratic discriminant analysis (LDA)](https://scikit-learn.org/stable/modules/lda_qda.html) is a supervised dimensionality reduction algorithm that projects data points onto a lower-dimensional subspace that separates different classes of data as well as possible.
+
+* [Kernel PCA (KPCA)](https://scikit-learn.org/stable/modules/decomposition.html#kernel-principal-component-analysis-kpca) is a nonlinear dimensionality reduction algorithm that projects data points onto a lower-dimensional subspace using a kernel function.
+Sparse principal component analysis (SPCA) is a dimensionality reduction algorithm that preserves the sparsity of the data while reducing its dimensionality.
+* [Nonnegative matrix factorization (NMF)](https://scikit-learn.org/stable/modules/decomposition.html#non-negative-matrix-factorization-nmf-or-nnmf) is a dimensionality reduction algorithm that decomposes a data matrix into a nonnegative basis matrix and a coefficient matrix.
+
+
+The choice of which algorithm to use depends on the specific application. For example, PCA is a good choice for applications where the data is linearly correlated, while LDA is a good choice for applications where the data is not linearly correlated.
+
+***
