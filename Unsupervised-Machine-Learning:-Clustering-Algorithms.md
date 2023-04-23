@@ -57,6 +57,18 @@ Using Scikit-learn clustering algorithms:
 [**Please see Jupyter Notebook Example**](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/MLClusteringAlgorithms.ipynb)
 
 ***
+### Cluster metrics
+
+The [sklearn.metrics.cluster](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics.cluster) submodule contains evaluation metrics for cluster analysis results. There are two forms of evaluation:
+
+* supervised, which uses a ground truth class values for each sample.
+* unsupervised, which does not and measures the ‘quality’ of the model itself.
+
+Different metrics can be used to evaluate clustering algorithms, including [Silhouette score](https://scikit-learn.org/stable/modules/clustering.html#silhouette-coefficient), [Calinski-Harabasz score](https://scikit-learn.org/stable/modules/clustering.html#calinski-harabasz-index), and [Davies-Bouldin index](https://scikit-learn.org/stable/modules/clustering.html#davies-bouldin-index).
+
+The choice of metric depends on the specific application, and it is often helpful to use multiple metrics to evaluate performance.
+
+***
 
 ## References
 
