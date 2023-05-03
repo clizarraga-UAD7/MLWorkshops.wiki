@@ -126,6 +126,66 @@ Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/M
 
 ***
 
+## Regression Algorithms in R
+
+An example R script for performing a linear regression (ordinary least squares):
+```
+
+# Load the dataset
+data <- read.csv("dataset.csv")
+
+# View the first few rows of the dataset
+head(data)
+
+# Perform a linear regression
+fit <- lm(dependent_variable ~ independent_variable, data=data)
+
+# View the summary of the regression results
+summary(fit)
+
+# Calculate R-squared
+rsq <- summary(fit)$r.squared
+
+# Calculate MSE
+predicted_values <- predict(fit, data)
+mse <- mean((predicted_values - data$dependent_variable)^2)
+
+# Calculate RMSE
+rmse <- sqrt(mse)
+
+# Print the metrics
+cat("R-squared:", round(rsq, 3), "\n")
+cat("MSE:", round(mse, 3), "\n")
+cat("RMSE:", round(rmse, 3), "\n")
+
+# Plot the regression line
+plot(data$independent_variable, data$dependent_variable, main="Linear Regression", xlab="Independent Variable", ylab="Dependent Variable")
+abline(fit, col="red")
+
+```
+
+An example R script for performing a polynomial regression of order _n=2_:
+
+```
+# Load the dataset
+data <- read.csv("dataset.csv")
+
+# View the first few rows of the dataset
+head(data)
+
+# Perform a polynomial regression
+fit <- lm(dependent_variable ~ poly(independent_variable, 2), data=data)
+
+# View the summary of the regression results
+summary(fit)
+
+# Plot the regression line
+plot(data$independent_variable, data$dependent_variable, main="Polynomial Regression", xlab="Independent Variable", ylab="Dependent Variable")
+lines(data$independent_variable, predict(fit), col="red")
+
+```
+
+
 ## References
 
 * [Introduction to Machine Learning with Scikit-Learn](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/index.html). Carpentries lesson.
@@ -138,7 +198,7 @@ Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/M
 ***
 
 Created: 02/22/2023 (C. Lizárraga); 
-Last update: 03/01/2023 (C. Lizárraga)
+Last update: 05/02/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
