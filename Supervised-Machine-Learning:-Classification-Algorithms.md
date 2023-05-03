@@ -178,6 +178,54 @@ plot(svmROC, main="Support Vector Machine ROC Curve", print.auc=TRUE)
 
 ```
 
+### Classification metrics in R example
+
+```
+# Load required packages
+library(caret)
+
+# Load data and split into training and testing sets
+data <- read.csv("dataset.csv")
+set.seed(123)
+trainIndex <- createDataPartition(data$target, p=0.8, list=FALSE)
+trainData <- data[trainIndex, ]
+testData <- data[-trainIndex, ]
+
+# Train the classification model (e.g. K-nearest neighbors)
+model <- train(target ~ num_var1 + num_var2 + cat_var1 + cat_var2, data=trainData, method="knn", preProcess=c("center", "scale"), tuneLength=10, trControl=trainControl(method="cv", number=10), metric="Accuracy", tuneGrid=data.frame(k=seq(1,20,2)))
+
+# Make predictions on the testing set
+predictions <- predict(model, testData)
+
+# Compute confusion matrix
+confMatrix <- confusionMatrix(predictions, testData$target)
+print("Confusion Matrix")
+print(confMatrix$table)
+
+# Compute accuracy
+accuracy <- confMatrix$overall["Accuracy"]
+print(paste("Accuracy:", accuracy))
+
+# Compute sensitivity/recall
+sensitivity <- confMatrix$byClass["Sensitivity"]
+print(paste("Sensitivity/Recall:", sensitivity))
+
+# Compute specificity
+specificity <- confMatrix$byClass["Specificity"]
+print(paste("Specificity:", specificity))
+
+# Compute precision
+precision <- confMatrix$byClass["Precision"]
+print(paste("Precision:", precision))
+
+# Compute F1 score
+f1Score <- confMatrix$byClass["F1"]
+print(paste("F1 Score:", f1Score))
+
+```
+
+
+
 ***
 
 ## References
