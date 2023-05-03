@@ -115,6 +115,71 @@ Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/M
 
 ***
 
+### Classification Algorithms using R.
+
+Example R code for creating and comparing K-nearest neighbors, Decision Tree, and Support Vector Machine classification models, including splitting into training and testing data, scaling numerical variables, confusion matrix, and ROC curve:
+
+```
+# Load required packages
+library(caret)
+library(pROC)
+library(e1071)
+library(rpart)
+
+# Load data and split into training and testing sets
+data <- read.csv("dataset.csv")
+set.seed(123)
+trainIndex <- createDataPartition(data$target, p=0.8, list=FALSE)
+trainData <- data[trainIndex, ]
+testData <- data[-trainIndex, ]
+
+# Scale numerical variables in the training and testing sets
+preProcValues <- preProcess(trainData[,c("num_var1", "num_var2")], method=c("center", "scale"))
+trainData[,c("num_var1", "num_var2")] <- predict(preProcValues, trainData[,c("num_var1", "num_var2")])
+testData[,c("num_var1", "num_var2")] <- predict(preProcValues, testData[,c("num_var1", "num_var2")])
+
+# Train the K-nearest neighbors model with k=5
+knnModel <- train(target ~ num_var1 + num_var2 + cat_var1 + cat_var2, data=trainData, method="knn", preProcess=c("center", "scale"), tuneLength=10, trControl=trainControl(method="cv", number=10), metric="Accuracy", tuneGrid=data.frame(k=seq(1,20,2)))
+
+# Train the Decision Tree model
+dtModel <- train(target ~ num_var1 + num_var2 + cat_var1 + cat_var2, data=trainData, method="rpart", preProcess=c("center", "scale"), tuneLength=10, trControl=trainControl(method="cv", number=10), metric="Accuracy")
+
+# Train the Support Vector Machine model
+svmModel <- svm(target ~ num_var1 + num_var2 + cat_var1 + cat_var2, data=trainData, kernel="linear", cost=1)
+
+# Make predictions on the testing set for all models
+knnPredictions <- predict(knnModel, testData)
+dtPredictions <- predict(dtModel, testData)
+svmPredictions <- predict(svmModel, testData)
+
+# Calculate confusion matrix for all models
+knnConfMatrix <- confusionMatrix(knnPredictions, testData$target)
+dtConfMatrix <- confusionMatrix(dtPredictions, testData$target)
+svmConfMatrix <- confusionMatrix(svmPredictions, testData$target)
+
+# Print confusion matrix for all models
+print("K-Nearest Neighbors Confusion Matrix")
+print(knnConfMatrix$table)
+print("Decision Tree Confusion Matrix")
+print(dtConfMatrix$table)
+print("Support Vector Machine Confusion Matrix")
+print(svmConfMatrix$table)
+
+# Plot ROC curve for all models
+knnROC <- roc(testData$target, predict(knnModel, testData, type="prob")[,2])
+dtROC <- roc(testData$target, predict(dtModel, testData, type="prob")[,2])
+svmROC <- roc(testData$target, predict(svmModel, testData, type="decision"), levels=c("0", "1"))
+
+par(mfrow=c(1,3))
+plot(knnROC, main="K-Nearest Neighbors ROC Curve", print.auc=TRUE)
+plot(dtROC, main="Decision Tree ROC Curve", print.auc=TRUE)
+plot(svmROC, main="Support Vector Machine ROC Curve", print.auc=TRUE)
+
+
+```
+
+***
+
 ## References
 
 * [Scikit-learn cheat sheet: methods for classification & regression](https://www.educative.io/blog/scikit-learn-cheat-sheet-classification-regression-methods). Aman Anand.
@@ -124,7 +189,7 @@ Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/M
 ***
 
 Created: 02/09/2023 (C. Lizárraga); 
-Last update: 02/21/2023 (C. Lizárraga)
+Last update: 05/03/2023 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
