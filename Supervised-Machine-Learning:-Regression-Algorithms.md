@@ -184,7 +184,7 @@ plot(data$independent_variable, data$dependent_variable, main="Polynomial Regres
 lines(data$independent_variable, predict(fit), col="red")
 
 ```
-
+***
 
 ## References
 
