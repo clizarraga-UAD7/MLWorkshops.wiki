@@ -72,7 +72,7 @@ There are many other machine learning algorithms that do not fit neatly into the
 
 These are just a small list of the many machine learning algorithms that are available. The best algorithm for a particular task will depend on the specific requirements of the task.
 
-
+*** 
 
 ### The Scikit-learn Library 
 
@@ -98,7 +98,15 @@ Classical Machine Learning refers to three paradigms of learning processes: [Sup
 * [Unsupervised Machine Learning: Clustering Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Clustering-Algorithms)
 * [Unsupervised Machine Learning: Dimensionality Reduction](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Dimensionality-Reduction)
 
-[**Machine Learning Glossary**](https://developers.google.com/machine-learning/glossary/fundamentals)
+***
+
+### General references
+
+* [Machine Learning Glossary](https://developers.google.com/machine-learning/glossary/fundamentals). Google Developers.
+* [Cheat Sheets for Machine Learning and Data Science](https://sites.google.com/view/datascience-cheat-sheets). Aqeel Anwar. 
+* [Machine Learning for Everyone](https://vas3k.com/blog/machine_learning/). Vask3's Blog.
+* [Google Machine Learning Education](https://developers.google.com/machine-learning)
+* [Machine Learning Online Resources](https://github.com/ua-data7/LearningResources/wiki/Machine-Learning). UA Data Science Institute. 
 
 ***
 
