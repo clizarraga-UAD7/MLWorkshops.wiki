@@ -1,6 +1,8 @@
 # List of applications that use GPT or other LLM
 
-<p><img src="https://images.unsplash.com/photo-1591696331111-ef9586a5b17a" width=840>
+<p><img src="https://images.unsplash.com/photo-1591696331111-ef9586a5b17a" width=800>
+
+(Image credit: [Markus Winkler](https://unsplash.com/@markuswinkler), Unsplash.com)
 
 ## LLMs
 
