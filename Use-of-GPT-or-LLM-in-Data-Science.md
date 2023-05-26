@@ -1,4 +1,4 @@
-# List of applications that use chatGPT or other LLM
+# List of applications that use GPT or other LLM
 
 <p><img src="https://images.unsplash.com/photo-1591696331111-ef9586a5b17a" width=840>
 
