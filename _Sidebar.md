@@ -10,6 +10,7 @@ Available Resources on Machine Learning.
 * [Unsupervised Machine Learning: Clustering Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Clustering-Algorithms)
 * [Unsupervised Machine Learning: Dimensionality Reduction](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Dimensionality-Reduction)
 * [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
+* [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 
 ***
 
