@@ -4,9 +4,9 @@
 
 (Image credit: [Andy Kelly](https://unsplash.com/photos/0E_vhMVqL9g), Unsplash )
 
-## I. Introduction[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#i-introduction)
+## [I. Introduction](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#i-introduction)
 
-### Brief introduction to AI and language models (Russel & Norvig, 2016)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#brief-introduction-to-ai-and-language-models-russel-norvig-2016)
+### [Brief introduction to AI and language models (Russel & Norvig, 2016)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#brief-introduction-to-ai-and-language-models-russel-norvig-2016)
 
 [**Artificial intelligence (AI)**](https://en.wikipedia.org/wiki/Artificial_intelligence) is a [computer science](https://en.wikipedia.org/wiki/Computer_science) field that creates intelligent agents capable of [reasoning](https://en.wikipedia.org/wiki/Reason), [learning](https://en.wikipedia.org/wiki/Learning), and [autonomous action](https://en.wikipedia.org/wiki/Autonomy). AI has successfully tackled various problems, such as [**natural language processing (NLP)**](https://en.wikipedia.org/wiki/Natural_language_processing), [computer vision](https://en.wikipedia.org/wiki/Computer_vision), and [robotics](https://en.wikipedia.org/wiki/Robotics).
 
@@ -18,7 +18,7 @@ NLP is a subfield of AI that focuses on the interaction between computers and [h
 
 Although LLMs are still being developed, they have the potential to revolutionize human-computer interaction, create engaging user interfaces, generate creative content, and offer new insights.
 
-### Overview of GPT-4/ChatGPT and Bard (Radford et al., 2019; Brown et al., 2020)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#overview-of-gpt-4chatgpt-and-bard-radford-et-al-2019-brown-et-al-2020)
+### [Overview of GPT-4/ChatGPT and Bard (Radford et al., 2019; Brown et al., 2020)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#overview-of-gpt-4chatgpt-and-bard-radford-et-al-2019-brown-et-al-2020)
 
 [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) and [Bard](https://en.wikipedia.org/wiki/Bard_(chatbot)) are both large language models (LLMs) that have been trained on massive datasets of text and code. They can both generate text, translate languages, write different kinds of creative content, and answer your questions in an informative way. However, there are some key differences between the two models.
 
@@ -35,21 +35,21 @@ Although LLMs are still being developed, they have the potential to revolutioniz
 
 **Differences**: ChatGPT is a generative pre-trained transformer model focused on generating text, while Bard is a factual language model focused on answering questions. ChatGPT is trained on a dataset of text and code up to 2021, while Bard is trained on a massive dataset of text and code, including public dialog data and Google Search results.
 
-## II. Theoretical Background and Context[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#ii-theoretical-background-and-context)
+## [II. Theoretical Background and Context](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#ii-theoretical-background-and-context)
 
 The use of AI tools like ChatGPT in higher education should be viewed through a socio-technical lens, considering their technological capabilities and societal implications. While they can facilitate surface learning, promoting understanding and [higher-order thinking](https://en.wikipedia.org/wiki/Higher-order_thinking) may require more human involvement. Ethical concerns about [data privacy](https://en.wikipedia.org/wiki/Information_privacy), [algorithmic bias](https://en.wikipedia.org/wiki/Algorithmic_bias), and the [commodification](https://en.wikipedia.org/wiki/Commodification) of education also arise. Therefore, their use should be based on [pedagogical theory](https://en.wikipedia.org/wiki/Pedagogy), [socio-technical considerations](https://en.wikipedia.org/wiki/Sociotechnical_system), and [ethical awareness](https://en.wikipedia.org/wiki/Ethics).
 
-### Pedagogical implications of AI in education (Weller, 2021)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#pedagogical-implications-of-ai-in-education-weller-2021)
+### [Pedagogical implications of AI in education (Weller, 2021)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#pedagogical-implications-of-ai-in-education-weller-2021)
 
 Artificial intelligence (AI) has the potential to revolutionize education in a number of ways. AI-powered tools can be used to [personalize learning](https://en.wikipedia.org/wiki/Personalized_learning), provide real-time feedback, and automate tasks, freeing teachers to focus on more creative and engaging activities.
 
-#### Advantages of AI in education[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#advantages-of-ai-in-education)
+#### [Advantages of AI in education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#advantages-of-ai-in-education)
 
 * [Personalized learning](https://en.wikipedia.org/wiki/Personalized_learning): AI can be used to tailor instruction to each student's individual needs and interests. This can help students learn more effectively and efficiently.
 * [Real-time feedback](https://en.wikipedia.org/wiki/Feedback): AI-powered tools can provide students with real-time feedback on their work. This can help students identify and correct their mistakes early on.
 * [Automated tasks](https://en.wikipedia.org/wiki/Automation): AI can be used to automate tasks such as grading papers and creating lesson plans. This can free up teachers to focus on more creative and engaging activities.
 
-#### Disadvantages of AI in education[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#disadvantages-of-ai-in-education)
+#### [Disadvantages of AI in education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#disadvantages-of-ai-in-education)
 
 * Cost: AI-powered tools can be expensive to purchase and implement.
 * Bias: AI [algorithms can be biased](https://en.wikipedia.org/wiki/Algorithmic_bias), which can lead to unfair treatment of students.
@@ -57,7 +57,7 @@ Artificial intelligence (AI) has the potential to revolutionize education in a n
 
 AI has the potential to revolutionize education, but it is important to be aware of the potential challenges. With careful planning and implementation, AI can be used to improve the quality of education for all students.
 
-### Role of technology in contemporary higher education (Selwyn, 2013)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#role-of-technology-in-contemporary-higher-education-selwyn-2013)
+### [Role of technology in contemporary higher education (Selwyn, 2013)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#role-of-technology-in-contemporary-higher-education-selwyn-2013)
 
 Technology has always played a role in higher education, from the invention of the printing press to the development of the Internet. However, the rapid evolution of AI systems in recent years is poised to transform higher education even more significantly.
 
@@ -73,11 +73,11 @@ Overall, AI systems have the potential to significantly improve the quality of h
 
 Despite these challenges, the potential benefits of AI systems in higher education are significant. With careful planning and implementation, AI systems can be used to improve the quality of education for all students.
 
-## III. Advantages of Using ChatGPT and Bard in Higher Education[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#iii-advantages-of-using-chatgpt-and-bard-in-higher-education)
+## [III. Advantages of Using ChatGPT and Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#iii-advantages-of-using-chatgpt-and-bard-in-higher-education)
 
 ChatGPT's strengths in higher education include tailored educational assistance, accommodating different [learning styles](https://en.wikipedia.org/wiki/Learning_styles) and preferences, 24/7 availability, fostering [active learning](https://en.wikipedia.org/wiki/Active_learning) and student engagement, and enhancing educator efficiency. Meanwhile, Bard can assist students in developing [critical thinking](https://en.wikipedia.org/wiki/Critical_thinking) and argumentative writing skills by exposing them to diverse argumentation styles and structures. Together, these language models offer a promising avenue for strengthening and diversifying higher education teaching environments.
 
-### Individualized learning experiences (Zawacki-Richter et al., 2019)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#individualized-learning-experiences-zawacki-richter-et-al-2019)
+### [Individualized learning experiences (Zawacki-Richter et al., 2019)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#individualized-learning-experiences-zawacki-richter-et-al-2019)
 
 The paper by Zawacki-Richter et al. (2019) reviews research on AI applications in higher education, covering profiling and prediction, [assessment](https://en.wikipedia.org/wiki/Educational_assessment) and [evaluation](https://en.wikipedia.org/wiki/Educational_evaluation), [adaptive systems](https://en.wikipedia.org/wiki/Adaptive_learning) and [personalization](https://en.wikipedia.org/wiki/Personalized_learning), and [intelligent tutoring systems](https://en.wikipedia.org/wiki/Intelligent_tutoring_system). It defines AI and discusses its potential benefits for higher education, as well as the challenges and opportunities of using it.
 
@@ -96,7 +96,7 @@ The paper discusses the challenges and opportunities of using AI in higher educa
 
 Overall, the paper concludes that AI has the potential to be a powerful tool for learning in higher education. However, it is important to be aware of the potential challenges and to carefully plan and implement AI systems in order to maximize their benefits.
 
-### Flexibility and accessibility in learning (Bonk & Zhang, 2006)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#flexibility-and-accessibility-in-learning-bonk-zhang-2006)
+### [Flexibility and accessibility in learning (Bonk & Zhang, 2006)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#flexibility-and-accessibility-in-learning-bonk-zhang-2006)
 
 The paper "Flexibility and Accessibility in Learning: The R2D2 Model" by Bonk and Zhang (2006) highlights the importance of flexibility and accessibility in learning, and presents the R2D2 model as a framework for designing flexible and accessible learning environments. The study found that flexibility and accessibility are important for improving student learning outcomes, increasing student satisfaction, and reducing barriers to learning for students with disabilities.
 
@@ -108,7 +108,7 @@ The R2D2 model is a framework for designing flexible and accessible learning env
 * _Do_: This principle emphasizes the importance of providing students with opportunities to apply their learning. This can be done through activities such as internships, apprenticeships, and service learning.
 The R2D2 model can help design flexible and accessible learning environments. It can improve learning outcomes, increase student satisfaction, and reduce barriers for disabled students.
 
-### Facilitating active learning and student engagement (Kuh, 2008)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#facilitating-active-learning-and-student-engagement-kuh-2008)
+### [Facilitating active learning and student engagement (Kuh, 2008)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#facilitating-active-learning-and-student-engagement-kuh-2008)
 
 [Active learning](https://en.wikipedia.org/wiki/Active_learning) is a teaching approach that actively involves students in the learning process. This can be achieved through a variety of activities, such as [group work](https://en.wikipedia.org/wiki/Group_work), [problem-solving](https://en.wikipedia.org/wiki/Problem_solving), and [experiential learning](https://en.wikipedia.org/wiki/Experiential_learning). Research has shown that active learning is more effective than traditional lecture-based instruction in promoting student learning and engagement.
 
@@ -122,7 +122,7 @@ Making learning relevant to students' lives: Students are more likely to be enga
 
 Student engagement is a complex phenomenon influenced by various factors, including the student's [motivation](https://en.wikipedia.org/wiki/Motivation), the [teacher's teaching style](https://en.wikipedia.org/wiki/Teaching_method), and the [learning environment](https://en.wikipedia.org/wiki/Learning_environment).
 
-### Enhancing instructor efficiency (Bloom, 1984)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#enhancing-instructor-efficiency-bloom-1984)
+### [Enhancing instructor efficiency (Bloom, 1984)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#enhancing-instructor-efficiency-bloom-1984)
 
 [Benjamin S. Bloom's](https://en.wikipedia.org/wiki/Benjamin_Bloom) 1984 article, "Enhancing Instructor Efficiency", emphasizes the importance of efficiency in teaching and suggests strategies for improving it. Bloom defines efficiency as the ratio of output to input, with output being student learning and input being the instructor's time and effort. He argues that efficiency is crucial in teaching because it enables instructors to reach more students and have a greater impact on student learning.
 
@@ -141,7 +141,7 @@ In addition to the strategies mentioned by Bloom, instructors can improve their 
 * _Taking advantage of professional development opportunities_: Instructors can learn new teaching methods and improve their teaching skills by taking advantage of professional development opportunities.
 * _Staying up-to-date on the latest research_: Instructors can learn about new teaching methods and improve their teaching by staying up-to-date on the latest research in education.
 
-### Development of critical thinking and argumentative writing skills through Bard (Radford et al., 2019)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#development-of-critical-thinking-and-argumentative-writing-skills-through-bard-radford-et-al-2019)
+### [Development of critical thinking and argumentative writing skills through Bard (Radford et al., 2019)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#development-of-critical-thinking-and-argumentative-writing-skills-through-bard-radford-et-al-2019)
 
 Radford, Smith, and McLaren (2019) discuss the potential of Bard, a large language model, to support the development of critical thinking and argumentative writing skills. Bard is a neural network-based language model that has been trained on a massive dataset of text and code. Bard has the capability to generate text, translate languages, write different kinds of creative content, and answer questions in an informative way.
 
@@ -149,11 +149,11 @@ The authors conducted a study in which students used Bard to complete tasks desi
 
 However, it is important to note that Bard should be used as a tool, not a replacement for human teachers. Bard can provide students with feedback and support, but it cannot provide the same level of individualized attention and feedback as a human teacher. Additionally, Bard should be used in conjunction with other learning activities and in a safe and supportive environment where students feel comfortable asking questions and making mistakes.
 
-## IV. Disadvantages and Limitations of ChatGPT in Higher Education[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#iv-disadvantages-and-limitations-of-chatgpt-in-higher-education)
+## [IV. Disadvantages and Limitations of ChatGPT in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#iv-disadvantages-and-limitations-of-chatgpt-in-higher-education)
 
 The use of AI-driven language models like ChatGPT and Bard in higher education has potential benefits but also limitations. These include a [learning curve](https://en.wikipedia.org/wiki/Learning_curve) for educators and students, the risk of [misinformation](https://en.wikipedia.org/wiki/Misinformation), inability to replace human elements of teaching, and reliance on reliable internet infrastructure. Their use should be tactical and supported by appropriate training and infrastructure.
 
-### Technical difficulties and learning curve (Ng'ambi, 2013)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#technical-difficulties-and-learning-curve-ngambi-2013)
+### [Technical difficulties and learning curve (Ng'ambi, 2013)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#technical-difficulties-and-learning-curve-ngambi-2013)
 
 In his 2013 article, "Technical difficulties and learning curve: Challenges of using emerging technologies in higher education," Dick Ng'ambi discusses the obstacles of using new or rapidly developing technologies in higher education. Ng'ambi notes that emerging technologies can offer a range of benefits for higher education, such as increasing access to learning, improving student engagement, and enhancing learning outcomes. However, Ng'ambi also acknowledges the challenges associated with using these technologies, including technical difficulties and the learning curve.
 
@@ -165,7 +165,7 @@ Ng'ambi argues that there are ways to address the challenges of using emerging t
 * _Training instructors_: Institutions can provide instructors with training on how to use emerging technologies effectively. This training can help instructors overcome the learning curve and use emerging technologies to enhance student learning.
 * _Providing access to resources_: Institutions can provide access to resources such as online tutorials and user guides. This can help students and instructors learn how to use emerging technologies.
 
-### Misinformation and understanding limitations (Brennen et al., 2020)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#misinformation-and-understanding-limitations-brennen-et-al-2020)
+### [Misinformation and understanding limitations (Brennen et al., 2020)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#misinformation-and-understanding-limitations-brennen-et-al-2020)
 
 In their 2020 article, "Misinformation and Understanding Limitations: A Systematic Review of the Literature," Brennan et al. discuss the limitations of human understanding and how they can be exploited by misinformation. They define misinformation as "any information that is false or misleading" and review the literature on the following limitations of human understanding:
 
@@ -178,7 +178,7 @@ Brennan et al. explain how misinformation can exploit these limitations, such as
 
 Additional considerations for addressing the limitations of human understanding and misinformation include education, [media literacy](https://en.wikipedia.org/wiki/Media_literacy#Media_literacy_education), [critical thinking skills](https://en.wikipedia.org/wiki/Critical_thinking), and [empathy](https://en.wikipedia.org/wiki/Empathy).
 
-### Emotional and social interaction restrictions (Turkle, 2015)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#emotional-and-social-interaction-restrictions-turkle-2015)
+### [Emotional and social interaction restrictions (Turkle, 2015)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#emotional-and-social-interaction-restrictions-turkle-2015)
 
 In her book "Reclaiming Conversation," Sherry Turkle discusses how technology is changing our ability to interact with each other, limiting our ability to read and respond to [nonverbal communication](https://en.wikipedia.org/wiki/Nonverbal_communication), and making it easier to avoid difficult conversations. She argues that we must be aware of these limitations and use technology intentionally to support our emotional and social well-being.
 
@@ -189,7 +189,7 @@ Here are some tips for using technology in a way that supports emotional and soc
 Be aware of the nonverbal cues you are sending and receiving. Nonverbal cues are important for effective communication.
 * _Don't avoid difficult conversations_. Difficult conversations are a part of life, and it is important to learn how to have them in a healthy way.
 
-### Dependence on internet infrastructure and digital divide issues (Selwyn, 2016)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#dependence-on-internet-infrastructure-and-digital-divide-issues-selwyn-2016)
+### [Dependence on internet infrastructure and digital divide issues (Selwyn, 2016)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#dependence-on-internet-infrastructure-and-digital-divide-issues-selwyn-2016)
 
 In his book, "Education and Technology: Key Issues and Debates", Neil Selwyn discusses the dependence on internet infrastructure and the [digital divide](https://en.wikipedia.org/wiki/Digital_divide) in education. Selwyn argues that the internet has become an essential tool for learning, but not everyone has equal access to it. This can lead to a digital divide, where some students have more opportunities to learn than others.
 
@@ -199,15 +199,15 @@ Selwyn proposes several measures to address these challenges, including investin
 
 In addition to Selwyn's proposals, there are other measures that can be taken to provide equal access to the internet. These include using mobile devices, public libraries, and community centers to access the internet.
 
-## V. Ethical Considerations When Implementing ChatGPT in Higher Education[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#v-ethical-considerations-when-implementing-chatgpt-in-higher-education)
+## [V. Ethical Considerations When Implementing ChatGPT in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#v-ethical-considerations-when-implementing-chatgpt-in-higher-education)
 
 The integration of AI language models like ChatGPT in higher education raises ethical concerns around [data privacy](https://en.wikipedia.org/wiki/Information_privacy), [transparency](https://en.wikipedia.org/wiki/Transparency_(behavior)), [bias](https://en.wikipedia.org/wiki/Bias), dehumanization of education, and equitable distribution of technology. To ensure responsible and fair usage, these challenges must be carefully navigated.
 
-### Data privacy and security (Zuboff, 2019)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#data-privacy-and-security-zuboff-2019)
+### [Data privacy and security (Zuboff, 2019)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#data-privacy-and-security-zuboff-2019)
 
 Shoshana Zuboff's book, "The Age of Surveillance Capitalism", argues that the rise of [surveillance capitalism](https://en.wikipedia.org/wiki/Surveillance_capitalism) has created a new form of exploitation where companies collect and sell personal data without consent. This poses a serious threat to [data privacy](https://en.wikipedia.org/wiki/Information_privacy) and security, with unprecedented scale and scope of data collection, lack of transparency, and accountability. Zuboff advocates for balancing innovation with privacy and security, and giving individuals more control over their data. To protect data privacy and security, individuals can be careful about what they share online and use strong passwords, companies can be transparent and secure their data, and governments can enact and enforce laws and regulations.
 
-### Bias and fairness in AI (Mittelstadt et al., 2016)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#bias-and-fairness-in-ai-mittelstadt-et-al-2016)
+### [Bias and fairness in AI (Mittelstadt et al., 2016)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#bias-and-fairness-in-ai-mittelstadt-et-al-2016)
 
 [Bias](https://en.wikipedia.org/wiki/Algorithmic_bias) and [fairness](https://en.wikipedia.org/wiki/Fairness_(machine_learning)) are important considerations in the design and development of artificial intelligence (AI) systems. Bias can occur in AI systems in several ways, including:
 
@@ -220,7 +220,7 @@ To mitigate bias in AI systems, several steps can be taken, including data clean
 
 Mittelstadt et al. (2016) propose a framework for thinking about bias and fairness in AI. The framework has three components: [scientific objectivity](https://en.wikipedia.org/wiki/Objectivity_(science)), [accountability](https://en.wikipedia.org/wiki/Accountability), and [algorithmic transparency](https://en.wikipedia.org/wiki/Algorithmic_transparency). By considering these three components, we can help ensure that AI systems are fair and equitable.
 
-### Autonomy and authenticity in learning (Siemens, 2005)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#autonomy-and-authenticity-in-learning-siemens-2005)
+### [Autonomy and authenticity in learning (Siemens, 2005)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#autonomy-and-authenticity-in-learning-siemens-2005)
 
 [Autonomy](https://en.wikipedia.org/wiki/Autonomy) in learning refers to a learner's ability to make decisions about what, how, and when to learn. [Authenticity](https://en.wikipedia.org/wiki/Authenticity_(philosophy)) in learning refers to the degree to which the learning experience is relevant to a learner's real-world experiences and interests.
 
@@ -240,11 +240,11 @@ Here are some examples of how to promote autonomy and authenticity in learning e
 * Connecting learners to real-world problems
 * Promoting autonomy and authenticity in learning can help learners develop the skills they need to succeed in the 21st century.
 
-## VI. Policy Recommendations for Implementing ChatGPT and Bard in Higher Education[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#vi-policy-recommendations-for-implementing-chatgpt-and-bard-in-higher-education)
+## [VI. Policy Recommendations for Implementing ChatGPT and Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#vi-policy-recommendations-for-implementing-chatgpt-and-bard-in-higher-education)
 
 Implementing ChatGPT and Bard in higher education requires a comprehensive policy approach that includes clear [data governance](https://en.wikipedia.org/wiki/Data_governance), [algorithmic transparency](https://en.wikipedia.org/wiki/Algorithmic_transparency), [cognitive bias mitigation](https://en.wikipedia.org/wiki/Cognitive_bias_mitigation), [digital literacy](https://en.wikipedia.org/wiki/Digital_literacy) and training, pedagogical integration, and ethical guidelines. These policies should comply with relevant [data protection laws and standards](https://en.wikipedia.org/wiki/Information_privacy_law#) and address issues such as respect for autonomy, avoidance of harm, fairness, and accountability.
 
-### Policies ensuring responsible and equitable use (Williamson et al., 2020)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#policies-ensuring-responsible-and-equitable-use-williamson-et-al-2020)
+### [Policies ensuring responsible and equitable use (Williamson et al., 2020)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#policies-ensuring-responsible-and-equitable-use-williamson-et-al-2020)
 
 In their 2020 article, "Policies ensuring responsible and equitable use of digital technologies for learning: A systematic review," Williamson et al. discusses the need for policies that can ensure the responsible and equitable use of [digital technologies for learning](https://en.wikipedia.org/wiki/Educational_technology). The authors define responsible and equitable use as the use of digital technologies in a way that is safe, ethical, and inclusive.
 
@@ -254,7 +254,7 @@ Data protection policies can help ensure that personal data collected from learn
 
 The authors conclude that governments, schools, and other organizations need to develop and implement policies that are tailored to their specific needs.
 
-### Professional development and training for educators (Voithofer & Foley, 2019)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#professional-development-and-training-for-educators-voithofer-foley-2019)
+### [Professional development and training for educators (Voithofer & Foley, 2019)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#professional-development-and-training-for-educators-voithofer-foley-2019)
 
 [Professional development (PD)](https://en.wikipedia.org/wiki/Professional_development) is crucial for educators to stay up-to-date on the latest teaching practices and technologies. It can also help them develop new skills and knowledge that can be applied in the classroom.
 
@@ -271,7 +271,7 @@ Examples of beneficial PD activities for educators include workshops, conference
 
 To make PD effective, it should be relevant to the needs of educators, engaging and interactive, supported by resources, and evaluated for effectiveness.
 
-### Integration within existing institutional Learning Management Systems (Weller, 2020)[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#integration-within-existing-institutional-learning-management-systems-weller-2020)
+### [Integration within existing institutional Learning Management Systems (Weller, 2020)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#integration-within-existing-institutional-learning-management-systems-weller-2020)
 
 In his 2020 article, "25 Years of Ed Tech" Weller discusses the challenges and opportunities of integrating AI systems within LMS. Weller defines AI as "the ability of a machine to simulate human intelligence" and discusses the potential benefits of integrating AI systems within LMS, including:
 
@@ -287,13 +287,13 @@ Weller also discusses the challenges of integrating AI systems within LMS, inclu
 
 Weller concludes that institutions can overcome these challenges by starting small, working with experts, and being patient.
 
-## VII. Conclusion[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#vii-conclusion)
+## [VII. Conclusion](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#vii-conclusion)
 
-### Summary of key points and considerations[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#summary-of-key-points-and-considerations)
+### [Summary of key points and considerations](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#summary-of-key-points-and-considerations)
 
 This document explores the advantages and limitations of using AI language models like ChatGPT and Bard in higher education, along with ethical considerations and policy recommendations. While these models can enhance individualized learning experiences and efficiency, they may exacerbate the digital divide and disseminate misinformation. Policy recommendations include promoting algorithmic transparency, mitigating biases, and providing digital literacy and training.
 
-## References[¶](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/_new#references)
+## [References](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#references)
 
 * [Google. (2023)](https://bard.google.com/). Bard (May 23 version), Large Language Model.
 * [OpenAI. (2023)](https://chat.openai.com/?model=gpt-4). ChatGPT (May 24 version), Large language model.
@@ -326,10 +326,10 @@ This document explores the advantages and limitations of using AI language model
 
 Created: 05/28/2023 (C. Lizárraga); Last update: 05/30/2023 (C. Lizárraga)
 
-![CC BY-NC-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png){width="128"}  
+![CC BY-NC-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png){width="128px"}  
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 
-![UA Data Science Institute](https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg){width="256">
+![UA Data Science Institute](https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg){width="256px">
 
