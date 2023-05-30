@@ -1,5 +1,5 @@
 
-# [Prompt Engineering Basics](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#prompt-engineering-basics)
+# [Prompt Engineering Basics for Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#prompt-engineering-basics)
 
 <img src="https://images.unsplash.com/photo-1655721530791-59f5bbd64a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" width=640>
 
@@ -105,7 +105,7 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 
 ***
 
-## Teaching and learning with ChatGPT and Bard
+## [Teaching and learning with ChatGPT and Bard](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#teaching-and-learning-with-chatgpt-and-bard)
 
 [ChatGPT](https://chat.openai.com/) and [Bard](https://bard.google.com/) can improve teaching and learning processes by generating and
  assessing information, and can be used as a standalone tool or 
@@ -125,7 +125,7 @@ and examples show how it can augment teaching and learning.
 | **Motivator** | AI offers games and challenges to extend learning | Teachers or students ask ChatGPT/Bard for ideas about how to  extend students’ learning after providing a summary of the current  level of knowledge (e.g., quizzes, exercises). |
 | **Dynamic assessment** | AI provides educators with a profile of each student’s current knowledge | Students engage in a tutorial-style dialogue with  ChatGPT/Bard, and then request that ChatGPT/Bard create a summary of their current  knowledge for sharing with their teacher or for assessment purposes. |
 
-## Use of ChatGPT and Bard to support teachers
+## [Use of ChatGPT and Bard to support teachers](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#use-of-chatgpt-and-bard-to-support-teachers)
 
 [ChatGPT 3.5](https://chat.openai.com/) is an AI chatbot that has been available since November 
 2022. It has the potential to revolutionize education systems, but it's 
@@ -142,7 +142,7 @@ exception? Can chatbots complete tasks currently done by teachers? What
 are the risks? How can teachers use ChatGPT and Bard to improve their practice 
 and efficiency?
 
-## Opportunities of using ChatGPT and Bard as a learning tool
+## [Opportunities of using ChatGPT and Bard as a learning tool](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#opportunities-of-using-chatgpt-and-bard-as-a-learning-tool)
 
 * **Enhance lessons**. In low- and middle-income 
 countries, teachers face the challenge of making a dense curriculum 
@@ -186,7 +186,6 @@ unintended consequences for low accuracy, poor grading or false positive
 considering systems for proctoring or grading, it is critical to take 
 measures to secure fairness, accountability, confidentiality, and 
 transparency of their algorithms whenever needed.
-
 
 ***
 
