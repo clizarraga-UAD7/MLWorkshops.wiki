@@ -1,6 +1,6 @@
 [Home](https://github.com/clizarraga-UAD7/MLWorkshops/wiki)
 
-Available Resources on Machine Learning.
+## Available Resources on Machine Learning.
 
 * [An Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms).
 * [An Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
@@ -9,11 +9,16 @@ Available Resources on Machine Learning.
 * [Supervised Machine Learning: Regression Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Supervised-Machine-Learning:-Regression-Algorithms)
 * [Unsupervised Machine Learning: Clustering Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Clustering-Algorithms)
 * [Unsupervised Machine Learning: Dimensionality Reduction](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Dimensionality-Reduction)
+
+## LLM Applications
+
 * [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
 * [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 * [Prompt Engineering Basics for Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
+* [Utilizing ChatGPT and Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education)
 
 ***
+## Other useful resources
 
 * [Python & General Tools for Data Science Resources](https://github.com/clizarraga-UAD7/Workshops/wiki)
 * [A Data Science Digital Library](https://github.com/ua-data7/LearningResources/wiki)
