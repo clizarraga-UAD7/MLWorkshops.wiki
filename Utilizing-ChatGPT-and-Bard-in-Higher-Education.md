@@ -1,6 +1,6 @@
 # Utilizing ChatGPT and Bard in Higher Education Teaching Environments: Benefits, Limitations, and Ethical Considerations
 
-![AI Girl and Robot](https://images.unsplash.com/photo-1507146153580-69a1fe6d8aa1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80){width="640"}
+![AI Girl and Robot](https://images.unsplash.com/photo-1507146153580-69a1fe6d8aa1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80|width="640px")
 
 (Image credit: [Andy Kelly](https://unsplash.com/photos/0E_vhMVqL9g), Unsplash )
 
@@ -326,10 +326,10 @@ This document explores the advantages and limitations of using AI language model
 
 Created: 05/28/2023 (C. Lizárraga); Last update: 05/30/2023 (C. Lizárraga)
 
-![CC BY-NC-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png){width="128px"}  
+![CC BY-NC-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png|width="128px")  
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 
-![UA Data Science Institute](https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg){width="256px">
+![UA Data Science Institute](https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg|width="256px")
 
