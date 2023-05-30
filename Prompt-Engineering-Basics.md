@@ -1,14 +1,11 @@
 
-
-
-
 # [Prompt Engineering Basics](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#prompt-engineering-basics)
 
 <img src="https://images.unsplash.com/photo-1655721530791-59f5bbd64a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" width=640>
 
 (Image credit: [Google DeepMind](https://unsplash.com/photos/Uln4sEaUwGE), Unsplash)
 
-## What is Prompt Engineering?](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#what-is-prompt-engineering)
+## [What is Prompt Engineering?](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#what-is-prompt-engineering)
 
 [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering) is the process of designing effective prompts to obtain desired responses from [large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model). LLMs are [statistical models](https://en.wikipedia.org/wiki/Statistical_model) trained on massive [datasets](https://en.wikipedia.org/wiki/Data_set) of [text](https://en.wikipedia.org/wiki/Text_corpus) and [code](https://en.wikipedia.org/wiki/Computer_program).
 
@@ -84,7 +81,7 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 | Prompt examples |
 | :-- |
 | `Tell me something I don't know! --size 50 --temperature 0.1 --category factual` |
-| `Tell me something I don't know! --size 50 --temperature 1 --category fun |
+| `Tell me something I don't know! --size 50 --temperature 1 --category fun` |
 | `Create a lesson plan for a {grade level} class that incorporates {specific topic or skill} and engages students through {specific teaching method or activity}` |
 | `Create a curriculum map for a {grade level} class that aligns with state standards and includes {specific topic or theme}` |
 | `Design a feedback system for {specific type of assignment} that provides constructive feedback to {grade level} students and promotes {specific learning outcome or skill}` |
