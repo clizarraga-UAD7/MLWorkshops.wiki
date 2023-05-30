@@ -4,7 +4,11 @@
 
 (Image credit: [Andy Kelly](https://unsplash.com/photos/0E_vhMVqL9g), Unsplash )
 
+***
+
 ## [I. Introduction](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#i-introduction)
+
+This document explores the integration of AI language models, specifically ChatGPT and Bard, into higher education teaching environments. It discusses potential advantages, such as promoting individualized learning experiences and accessibility, as well as limitations and ethical considerations. The text proposes policy recommendations for educators and institutional decision-makers to successfully implement these technologies while mitigating potential risks and addressing ethical and pedagogical concerns.
 
 ### [Brief introduction to AI and language models (Russel & Norvig, 2016)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#brief-introduction-to-ai-and-language-models-russel-norvig-2016)
 
