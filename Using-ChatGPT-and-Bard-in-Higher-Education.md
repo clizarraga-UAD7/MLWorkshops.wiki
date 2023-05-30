@@ -153,15 +153,15 @@ The authors conducted a study in which students used Bard to complete tasks desi
 
 However, it is important to note that Bard should be used as a tool, not a replacement for human teachers. Bard can provide students with feedback and support, but it cannot provide the same level of individualized attention and feedback as a human teacher. Additionally, Bard should be used in conjunction with other learning activities and in a safe and supportive environment where students feel comfortable asking questions and making mistakes.
 
-## [IV. Disadvantages and Limitations of ChatGPT in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#iv-disadvantages-and-limitations-of-chatgpt-in-higher-education)
+## [IV. Disadvantages and Limitations of ChatGPT in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education#iv-disadvantages-and-limitations-of-chatgpt-in-higher-education)
 
 The use of AI-driven language models like ChatGPT and Bard in higher education has potential benefits but also limitations. These include a [learning curve](https://en.wikipedia.org/wiki/Learning_curve) for educators and students, the risk of [misinformation](https://en.wikipedia.org/wiki/Misinformation), inability to replace human elements of teaching, and reliance on reliable internet infrastructure. Their use should be tactical and supported by appropriate training and infrastructure.
 
-### [Technical difficulties and learning curve (Ng'ambi, 2013)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#technical-difficulties-and-learning-curve-ngambi-2013)
+### [Technical difficulties and learning curve (Ng'ambi, 2013)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education#technical-difficulties-and-learning-curve-ngambi-2013)
 
 In his 2013 article, "Technical difficulties and learning curve: Challenges of using emerging technologies in higher education," Dick Ng'ambi discusses the obstacles of using new or rapidly developing technologies in higher education. Ng'ambi notes that emerging technologies can offer a range of benefits for higher education, such as increasing access to learning, improving student engagement, and enhancing learning outcomes. However, Ng'ambi also acknowledges the challenges associated with using these technologies, including technical difficulties and the learning curve.
 
-Technical difficulties can encompass problems with hardware, software, and internet connectivity. These issues can make it challenging for students and instructors to effectively utilize emerging technologies. The [learning curve](https://en.wikipedia.org/wiki/Learning_curve) refers to the time and effort required to become proficient in using emerging technologies. The learning curve can be steep for both students and instructors, which may lead to reluctance to adopt emerging technologies.
+Technical difficulties can encompass problems with hardware, software, and internet connectivity. These issues can make it challenging for students and instructors to effectively use emerging technologies. The [learning curve](https://en.wikipedia.org/wiki/Learning_curve) refers to the time and effort required to become proficient in using emerging technologies. The learning curve can be steep for both students and instructors, which may lead to reluctance to adopt emerging technologies.
 
 Ng'ambi argues that there are ways to address the challenges of using emerging technologies in higher education. These include:
 
@@ -203,11 +203,11 @@ Selwyn proposes several measures to address these challenges, including investin
 
 In addition to Selwyn's proposals, there are other measures that can be taken to provide equal access to the internet. These include using mobile devices, public libraries, and community centers to access the internet.
 
-## [V. Ethical Considerations When Implementing ChatGPT in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#v-ethical-considerations-when-implementing-chatgpt-in-higher-education)
+## [V. Ethical Considerations When Implementing ChatGPT in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education#v-ethical-considerations-when-implementing-chatgpt-in-higher-education)
 
 The integration of AI language models like ChatGPT in higher education raises ethical concerns around [data privacy](https://en.wikipedia.org/wiki/Information_privacy), [transparency](https://en.wikipedia.org/wiki/Transparency_(behavior)), [bias](https://en.wikipedia.org/wiki/Bias), dehumanization of education, and equitable distribution of technology. To ensure responsible and fair usage, these challenges must be carefully navigated.
 
-### [Data privacy and security (Zuboff, 2019)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education#data-privacy-and-security-zuboff-2019)
+### [Data privacy and security (Zuboff, 2019)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education#data-privacy-and-security-zuboff-2019)
 
 Shoshana Zuboff's book, "The Age of Surveillance Capitalism", argues that the rise of [surveillance capitalism](https://en.wikipedia.org/wiki/Surveillance_capitalism) has created a new form of exploitation where companies collect and sell personal data without consent. This poses a serious threat to [data privacy](https://en.wikipedia.org/wiki/Information_privacy) and security, with unprecedented scale and scope of data collection, lack of transparency, and accountability. Zuboff advocates for balancing innovation with privacy and security, and giving individuals more control over their data. To protect data privacy and security, individuals can be careful about what they share online and use strong passwords, companies can be transparent and secure their data, and governments can enact and enforce laws and regulations.
 
