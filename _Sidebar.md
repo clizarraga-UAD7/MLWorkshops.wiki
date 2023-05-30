@@ -15,7 +15,7 @@
 * [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
 * [Use of GPT or LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 * [Prompt Engineering Basics for Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
-* [Utilizing ChatGPT and Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education)
+* [Using ChatGPT and Bard in Higher Education](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Utilizing-ChatGPT-and-Bard-in-Higher-Education)
 
 ***
 ## Other useful resources
