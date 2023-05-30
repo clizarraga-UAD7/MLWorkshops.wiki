@@ -105,29 +105,29 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 
 ***
 
-## Teaching and learning
+## Teaching and learning with ChatGPT and Bard
 
-ChatGPT can improve teaching and learning processes by generating and
+[ChatGPT](https://chat.openai.com/) and [Bard](https://bard.google.com/) can improve teaching and learning processes by generating and
  assessing information, and can be used as a standalone tool or 
 integrated into other systems. It can perform simple or technical tasks 
 and examples show how it can augment teaching and learning.
 
 | Role playing | Description | Example of implementation |
 | :-- | :-- | :-- |
-| **Possibility engine** | AI can suggest alternative ways to express an idea | Students can write queries in ChatGPT and use the "Regenerate" response function to explore alternative responses. |
-| **Socratic opponent** | AI can act as an opponent to develop and argument | Students can enter prompts into ChatGPT, using the  structure of a conversation or debate. Teachers can ask their students  to use ChatGPT to prepare for discussions. |
-| **Collaboration coach** | AI helps groups to research and solve problems together | When completing tasks and assignments, students can use ChatGPT to find information while working in groups. | 
-| **Guide on the side** | AI acts as a guide to navigate physical and conceptual spaces | Teachers use ChatGPT to generate content for their  classes or courses, such as discussion questions, and to seek advice on  how to support students in learning specific concepts. |
-| **Personal tutor** | AI tutors each student and gives immediate feedback on progress | ChatGPT provides personalized feedback to students based on information provided by students or teachers (e.g., test scores). |
-| **Co-designer** | AI assists throughout the design process | Teachers can seek ideas from ChatGPT for designing or  updating a curriculum, including rubrics for assessment. Alternatively,  they can focus on specific goals, such as making the curriculum more  accessible. ChatGPT can provide recommendations and suggestions to help  achieve these objectives. |
-| **Exploratorium**  | AI provides tools to play with, explore and interpret data | Teachers provide basic information to students who  write different queries in ChatGPT to find out more. ChatGPT can be used  to support language learning. |
-| **Study buddy** | AI helps the student reflect on learning material | Students explain their current level of understanding  to ChatGPT and ask for ways to help them study the material. ChatGPT  could also be used to help students prepare for other tasks (e.g., job  interviews). |
-| **Motivator** | AI offers games and challenges to extend learning | Teachers or students ask ChatGPT for ideas about how to  extend students’ learning after providing a summary of the current  level of knowledge (e.g., quizzes, exercises). |
-| **Dynamic assessment** | AI provides educators with a profile of each student’s current knowledge | Students engage in a tutorial-style dialogue with  ChatGPT, and then request that ChatGPT create a summary of their current  knowledge for sharing with their teacher or for assessment purposes. |
+| **Possibility engine** | AI can suggest alternative ways to express an idea | Students can write queries in ChatGPT/Bard and use the "Regenerate" response function to explore alternative responses. |
+| **Socratic opponent** | AI can act as an opponent to develop and argument | Students can enter prompts into ChatGPT/Bard, using the  structure of a conversation or debate. Teachers can ask their students  to use ChatGPT/Bard to prepare for discussions. |
+| **Collaboration coach** | AI helps groups to research and solve problems together | When completing tasks and assignments, students can use ChatGPT/Bard to find information while working in groups. | 
+| **Guide on the side** | AI acts as a guide to navigate physical and conceptual spaces | Teachers use ChatGPT/Bard to generate content for their  classes or courses, such as discussion questions, and to seek advice on  how to support students in learning specific concepts. |
+| **Personal tutor** | AI tutors each student and gives immediate feedback on progress | ChatGPT/Bard provides personalized feedback to students based on information provided by students or teachers (e.g., test scores). |
+| **Co-designer** | AI assists throughout the design process | Teachers can seek ideas from ChatGPT/Bard for designing or  updating a curriculum, including rubrics for assessment. Alternatively,  they can focus on specific goals, such as making the curriculum more  accessible. ChatGPT can provide recommendations and suggestions to help  achieve these objectives. |
+| **Exploratorium**  | AI provides tools to play with, explore and interpret data | Teachers provide basic information to students who  write different queries in ChatGPT to find out more. ChatGPT/Bard can be used  to support language learning. |
+| **Study buddy** | AI helps the student reflect on learning material | Students explain their current level of understanding  to ChatGPT/Bard and ask for ways to help them study the material. ChatGPT/Bard  could also be used to help students prepare for other tasks (e.g., job  interviews). |
+| **Motivator** | AI offers games and challenges to extend learning | Teachers or students ask ChatGPT/Bard for ideas about how to  extend students’ learning after providing a summary of the current  level of knowledge (e.g., quizzes, exercises). |
+| **Dynamic assessment** | AI provides educators with a profile of each student’s current knowledge | Students engage in a tutorial-style dialogue with  ChatGPT/Bard, and then request that ChatGPT/Bard create a summary of their current  knowledge for sharing with their teacher or for assessment purposes. |
 
-## Use of ChatGPT to support teachers
+## Use of ChatGPT and Bard to support teachers
 
-ChatGPT 3.5 is an AI chatbot that has been available since November 
+[ChatGPT 3.5](https://chat.openai.com/) is an AI chatbot that has been available since November 
 2022. It has the potential to revolutionize education systems, but it's 
 also a threat. Some people have tried to ban ChatGPT in schools, while 
 others believe it's the "silver bullet" solution to many education 
@@ -136,22 +136,22 @@ sector is unclear.
 
 Skeptics say chatbots harm learning, but they disrupt traditional 
 tools like essay writing. With a shortage of 69 million teachers 
-worldwide, could ChatGPT supplement or replace them? The launch of 
-ChatGPT shows potential to replace some human tasks. Are teachers an 
+worldwide, could ChatGPT or Bard supplement or replace them? The launch of 
+ChatGPT and Bard shows potential to replace some human tasks. Are teachers an 
 exception? Can chatbots complete tasks currently done by teachers? What 
-are the risks? How can teachers use ChatGPT to improve their practice 
+are the risks? How can teachers use ChatGPT and Bard to improve their practice 
 and efficiency?
 
-## Opportunities of using ChatGPT as a learning tool
+## Opportunities of using ChatGPT and Bard as a learning tool
 
 * **Enhance lessons**. In low- and middle-income 
 countries, teachers face the challenge of making a dense curriculum 
-engaging. To help with this, ChatGPT can translate learning objectives 
+engaging. To help with this, ChatGPT/Bard can translate learning objectives 
 into lesson plans, offer ideas for class preparation, and aid in 
-creating new assignments and assessments. However, ChatGPT does not 
+creating new assignments and assessments. However, ChatGPT/Bard does not 
 assist with delivery, so teachers must still have strong teaching skills
  to ensure quality lessons.
-* **Create assessment questions**. ChatGPT can help 
+* **Create assessment questions**. ChatGPT/Bard can help 
 teachers improve assessment questions and generate multiple-choice 
 items. It can also encourage higher-order thinking skills by providing 
 prompts for essay questions and practical tasks. By using different 
@@ -164,10 +164,10 @@ English, even when evidence suggests the opposite approach. In such
 situations, teachers who are not proficient in English struggle to teach
  effectively. A proposed solution is the use of chatbots to enhance 
 teachers' language proficiency, enabling them to teach better in both 
-their native and a foreign language. Tools like Duolingo and GPT 
+their native and a foreign language. Tools like [Duolingo](https://www.duolingo.com/) and ChatGPT 
 reportedly provide affordable, accessible, and highly personalized 
 language lessons.
-* **Provide additional support to students**. ChatGPT can
+* **Provide additional support to students**. ChatGPT/Bard can
  be used by teachers to encourage student curiosity and generate ideas 
 for homework assignments. AI tools are particularly helpful in 
 identifying the source information used in the chats. However, there is a
@@ -178,7 +178,7 @@ privacy risks, bias, and hallucination. Furthermore, teachers should
 focus on questions that cannot be answered by ChatGPT, such as those 
 that require knowledge outside of the chatbot's training data, such as 
 human emotions or subjective perspectives.
-* **Grading assessment and papers**. ChatGPT can be used 
+* **Grading assessment and papers**. ChatGPT/Bard can be used 
 to automatically grade multiple-choice/one-answer tests; it can also 
 help teachers with standards-based grading.  This has potential 
 unintended consequences for low accuracy, poor grading or false positive
