@@ -326,10 +326,10 @@ This document explores the advantages and limitations of using AI language model
 
 Created: 05/28/2023 (C. Lizárraga); Last update: 05/30/2023 (C. Lizárraga)
 
-![CC BY-NC-SA 4.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png | width="128px")  
+![CC BY-NC-SA 4.0| 128](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png)  
 
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 
-![UA Data Science Institute](https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg | width="256px")
+![UA Data Science Institute](https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg|width="256px")
 
