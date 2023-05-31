@@ -26,7 +26,7 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 | Type of prompts | 	Writing styles	| Role Playing: "Act as X" |
 | :--: | :--: | :--: |
 | Binary | Academic | Agricultural Engineer |
-| Comparative |	Confrontational	| Business Consultant |
+| Comparative |	Confrontational	| Bill Gates |
 | Explanation |	Creative |	Chemistry Professor |
 | Feed-back |	Formal |	Defense Attorney |
 | Fill-in-the-blank |	Humorous |	Environmental Scientist |
@@ -34,8 +34,8 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 | Multiple choice |	Journalistic |	Geoscientist |
 | Ordering |	Narrative |	Health Educator |
 | Open-ended |	Objective |	Industrial Engineer |
-| Prediction |	Poetic	| Job Recruiter |
-| Scenario |	Technical |	Landscape Architect |
+| Prediction |	Poetic	| Mark Twain |
+| Scenario |	Technical |	William Shakespeare |
 | more ... |	more ...  |	more ... |
 
 ## [Other type of ChatGPT/Bard tasks](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#other-type-of-chatgptbard-tasks)
@@ -45,7 +45,7 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 | **NLP** |  |	
 | Text generation |	Write a ... |
 | Summarization	| Summarize this text: ... |
-| Open question answering |	(Who/What/Where/When/Why) did ... |
+| Open question answering |	(How/Who/What/Where/When/Why) did ... |
 | Paraphrase |	Rewrite this text: ... |
 | Machine translation |	Translate this text into _Language_ : ... |
 | **Structured output styles** |	|
