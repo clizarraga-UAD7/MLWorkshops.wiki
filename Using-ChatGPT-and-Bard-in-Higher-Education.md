@@ -258,7 +258,7 @@ Data protection policies can help ensure that personal data collected from learn
 
 The authors conclude that governments, schools, and other organizations need to develop and implement policies that are tailored to their specific needs.
 
-### [Professional development and training for educators (Voithofer & Foley, 2007)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education#professional-development-and-training-for-educators-voithofer-foley-2019)
+### [Professional development and training for educators (Voithofer & Foley, 2007)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education#professional-development-and-training-for-educators-voithofer-foley-2007)
 
 [Professional development (PD)](https://en.wikipedia.org/wiki/Professional_development) is crucial for educators to stay up-to-date on the latest teaching practices and technologies. It can also help them develop new skills and knowledge that can be applied in the classroom.
 
@@ -311,7 +311,7 @@ This document explores the advantages and limitations of using AI language model
 * [Entwistle, N. (2000)](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=d4af6b6974d0ebc6e9c674a99c488962ac11e431). Promoting deep learning through teaching and assessment: Conceptual frameworks and educational contexts. 1st Annual Conference of the Teaching and Learning Research Programme, Leicester.
 * [Jonassen, D. (1994)](https://www.learntechlib.org/p/171050/). Thinking technology: Toward a constructivist design model. Educational Technology, 34(4), 34-37.
 * [Kuh, G. D. (2008)](https://qubeshub.org/community/groups/jan2020/File:/uploads/High-Impact_Educational_Practices_What_They_Are_Who_Has_Access_to_Them_and_Why_They_Matter.pdf). High-impact educational practices: What they are, who has access to them, and why they matter. Association of American Colleges and Universities.
-* [Learning Policy Institute](). Effective Teacher Professional Development.
+* [Learning Policy Institute (2017)](https://learningpolicyinstitute.org/sites/default/files/product-files/Effective_Teacher_Professional_Development_REPORT.pdf). Effective Teacher Professional Development.
 * [Luckin, R. (2018)](https://eric.ed.gov/?id=ED584840). Machine learning and human intelligence: the future of education for the 21st century. British Journal of Educational Studies, 66(3), 302-319.
 * [Mittelstadt, B. D., Allo, P., Taddeo, M., Wachter, S., & Floridi, L. (2016)](https://journals.sagepub.com/doi/pdf/10.1177/2053951716679679). The ethics of algorithms: Mapping the debate. Big Data & Society, 3(2), 205395171667967. 
 * [Ng'ambi, D. (2013)](https://bera-journals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjet.12053). Effective and ineffective uses of emerging technologies: Towards a transformative pedagogical model. British Journal of Educational Technology, 44(4), 652-661.
