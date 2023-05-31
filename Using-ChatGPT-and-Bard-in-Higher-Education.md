@@ -258,22 +258,21 @@ Data protection policies can help ensure that personal data collected from learn
 
 The authors conclude that governments, schools, and other organizations need to develop and implement policies that are tailored to their specific needs.
 
-### [Professional development and training for educators (Voithofer & Foley, 2019)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education#professional-development-and-training-for-educators-voithofer-foley-2019)
+### [Professional development and training for educators (Voithofer & Foley, 2007)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education#professional-development-and-training-for-educators-voithofer-foley-2019)
 
 [Professional development (PD)](https://en.wikipedia.org/wiki/Professional_development) is crucial for educators to stay up-to-date on the latest teaching practices and technologies. It can also help them develop new skills and knowledge that can be applied in the classroom.
 
-In their 2019 article, "Professional Development for Educators: A Review of the Literature," Voithofer & Foley emphasize the importance of PD for educators. They define PD as "any activity that enhances the professional knowledge, skills, or attitudes of an educator," and review the literature to find that PD yields significant benefits for educators, including:
+Professional development is a continuous process of learning and improvement that helps educators to improve their teaching practice. PD can take many forms, including workshops, conferences, online courses, and mentoring programs. The goal of PD is to help educators to acquire new knowledge and skills, to reflect on their practice, and to collaborate with other educators.
 
-* _Increased knowledge and skills_: PD can introduce educators to new teaching practices and technologies.
-* Improved teaching_: PD can help educators enhance their teaching practices.
-* Increased job satisfaction_: PD can increase educators' job satisfaction.
-* _Reduced stress_: PD can help reduce stress levels for educators.
+There is a growing body of research that suggests that PD can have a positive impact on student learning. For example, a study by the National Education Association (NEA) found that teachers who participated in high-quality PD were more likely to report that their students were making progress in their learning.
 
-The authors conclude that PD is essential for educators, and recommend that schools and districts provide tailored PD opportunities.
+However, not all PD is created equal. In order to be effective, PD must be:
 
-Examples of beneficial PD activities for educators include workshops, conferences, online courses, and self-study. Providing tailored PD opportunities can help educators stay up-to-date on the latest teaching practices and technologies, improve their teaching practices, and provide the best possible education for their students.
+* Relevant to the needs of the educator and the students they teach
+* Well-designed and delivered
+* Ongoing and sustained
 
-To make PD effective, it should be relevant to the needs of educators, engaging and interactive, supported by resources, and evaluated for effectiveness.
+The article "Digital Dissonances: Structuring Absences in National Discourses on Equity and Educational Technologies" (Voithofer & Foley, 2007), argues that national discourses on educational technology often fail to address issues of equity and promote a universal approach that can exacerbate existing inequities. The authors advocate for a more contextual approach that takes into account the specific needs of different communities and a redistribution of resources to accommodate complex historical and cultural factors.
 
 ### [Integration within existing institutional Learning Management Systems (Weller, 2020)](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-and-Bard-in-Higher-Education#integration-within-existing-institutional-learning-management-systems-weller-2020)
 
@@ -312,15 +311,17 @@ This document explores the advantages and limitations of using AI language model
 * [Entwistle, N. (2000)](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=d4af6b6974d0ebc6e9c674a99c488962ac11e431). Promoting deep learning through teaching and assessment: Conceptual frameworks and educational contexts. 1st Annual Conference of the Teaching and Learning Research Programme, Leicester.
 * [Jonassen, D. (1994)](https://www.learntechlib.org/p/171050/). Thinking technology: Toward a constructivist design model. Educational Technology, 34(4), 34-37.
 * [Kuh, G. D. (2008)](https://qubeshub.org/community/groups/jan2020/File:/uploads/High-Impact_Educational_Practices_What_They_Are_Who_Has_Access_to_Them_and_Why_They_Matter.pdf). High-impact educational practices: What they are, who has access to them, and why they matter. Association of American Colleges and Universities.
+* [Learning Policy Institute](). Effective Teacher Professional Development.
 * [Luckin, R. (2018)](https://eric.ed.gov/?id=ED584840). Machine learning and human intelligence: the future of education for the 21st century. British Journal of Educational Studies, 66(3), 302-319.
-* [Mittelstadt, B. D., Allo, P., Taddeo, M., Wachter, S., & Floridi, L. (2016)](https://journals.sagepub.com/doi/pdf/10.1177/2053951716679679). The ethics of algorithms: Mapping the debate. Big Data & Society, 3(2), 205395171667967.
+* [Mittelstadt, B. D., Allo, P., Taddeo, M., Wachter, S., & Floridi, L. (2016)](https://journals.sagepub.com/doi/pdf/10.1177/2053951716679679). The ethics of algorithms: Mapping the debate. Big Data & Society, 3(2), 205395171667967. 
 * [Ng'ambi, D. (2013)](https://bera-journals.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/bjet.12053). Effective and ineffective uses of emerging technologies: Towards a transformative pedagogical model. British Journal of Educational Technology, 44(4), 652-661.
 * [Radford, A., et al. (2019)](https://life-extension.github.io/2020/05/27/GPT%E6%8A%80%E6%9C%AF%E5%88%9D%E6%8E%A2/language-models.pdf). Language models are unsupervised multitask learners. OpenAI Blog, 1(8).
-* [Russell, S., & Norvig, P. (2016)](https://scholar.alaqsa.edu.ps/9195/1/Artificial%20Intelligence%20A%20Modern%20Approach%20%283rd%20Edition%29.pdf%20%28%20PDFDrive%20%29.pdf). Artificial intelligence: a modern approach. Malaysia; Pearson Education Limited.
+* Russell, S., & Norvig, P. (2016). Artificial intelligence: a modern approach. Malaysia; Pearson Education Limited.
 * [Selwyn, N. (2013)](https://books.google.com/books?hl=en&lr=&id=sUY3AgAAQBAJ&oi=fnd&pg=PP1&dq=Selwyn,+N.+(2013).+_Distrusting+educational+technology:+Critical+questions+for+changing+times_&ots=o4qG1C0zH7&sig=tlYTbR9thUV_VO1hCBxVqqTtX_c#v=onepage&q=Selwyn%2C%20N.%20(2013).%20_Distrusting%20educational%20technology%3A%20Critical%20questions%20for%20changing%20times_&f=false). Distrusting educational technology: Critical questions for changing times. Routledge.
 * [Selwyn, N. (2016)](https://www.google.com/books/edition/Education_and_Technology/mmbqDAAAQBAJ?hl=en). Education and technology: Key issues and debates. Bloomsbury Publishing.
 * [Siemens, G. (2005)](http://www.edtechpolicy.org/AAASGW/Session2/siemens_article.pdf). Connectivism: A learning theory for the digital age. International Journal of Instructional Technology and Distance Learning, 2(1), 3-10.
 * [Turkle, S. (2015)](https://www.nsrfharmony.org/wp-content/uploads/2017/11/Book-review1.pdf). Reclaiming conversation: The power of talk in a digital age. Penguin Press.
+* [Voithofer, R., & Foley, A. (2007)](https://www.tandfonline.com/doi/pdf/10.1080/10665680601088515?casa_token=u947ETxZkYcAAAAA:dtNuL2Q1X2pPl1-QJtx9wox9Kdcxmkgk6HeSWfq4fhKHKAyVOZhg1SdsvC1Kd8PePhyXTudjQOKv). Digital dissonances: Structuring absences in national discourses on equity and educational technologies. Equity & Excellence in Education, 40(1), 14-25.
 * [Weller, M. (2020)](https://oro.open.ac.uk/70428/1/120290_99Z_Weller_2020-25_Years_of_Ed_Tech.pdf%20). 25 Years of Ed Tech. Athabasca University Press.
 * [Williamson, B., Eynon, R., & Potter, J. (2020)](https://www.tandfonline.com/doi/full/10.1080/17439884.2020.1761641). Pandemic politics, pedagogies and practices: digital technologies and distance education during the coronavirus emergency. Learning, Media and Technology, 45(2), 107-114.
 * [Zawacki-Richter, O., Marín, V. I., Bond, M., & Gouverneur, F. (2019)](https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-019-0171-0?fbclid=IwAR0vSk4s9y0V0vExpcAel6yL4LEb-PrNDnlreOB5WrGxlu8-3awpYGgK6Ig). Systematic review of research on artificial intelligence applications in higher education–where are the educators? International Journal of Educational Technology in Higher Education, 16(1), 39.
