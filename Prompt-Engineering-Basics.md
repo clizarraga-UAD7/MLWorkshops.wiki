@@ -23,6 +23,8 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 
 ## [Brief ChatGPT/Bard Cheat Sheet](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#brief-chatgptbard-cheat-sheet)
 
+OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google.com/), have some similarities LLMs, but have inner differences, but accept same syntax.
+
 | Type of prompts | 	Writing styles	| Role Playing: "Act as X" |
 | :--: | :--: | :--: |
 | Binary | Academic | Agricultural Engineer |
