@@ -105,6 +105,42 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 | `Develop a plan for regular self-reflection on teaching practices and identification of areas for improvement` |
 | `Create a plan for assessing student learning that includes {specific formative and summative assessments}` |
 
+### Using ChatGPT/Bard as a Study Buddy
+
+| Type | Prompt example |
+| :-- | :-- |
+| **Exam preparation** | |
+| Generate questions | `Generate practice questions on this: {paste material or give topic}` |
+| Multiple-choice questions | `Generate multiple choice questions on this: {paste material or give topic}` |
+| Create flashcards | `Create flashcards on this topic for me: {paste material or give topic}` | 
+| Improve text/explanation | `How can the following text/explanation about {topic} be improved?: {paste text}` | 
+| Mnemonics | `Help me remember the 5 most common fact/properties about {topic}` |
+| Historical or factual events | `Help me memorize US History` |
+| **Formulas and equations assistance** | | 
+| Step-by-step instructions | `Find the derivative of f(x) = 3x^3 + 2x^2 + 1` | 
+| Concepts clarification | `Clarify the concept for the equation: Find the derivative of f(x) = 3x^3 + 2x^2 + 1` | 
+| **Language learning** | |
+| Vocabulary building  | `What does 'aimer' mean in French and what is the antonym?` |
+| Conversation practice | `Engage me in a conversation in French (I'm a beginner)` |
+
+ChatGPT and Bard used in Academic & essay writing can help you in:
+
+1. Summarization: Can provide brief overviews of lengthy articles, helping to summarize their content.
+
+2. Feedback on essays: Can offer feedback on drafts of academic papers by highlighting areas that need improvement, suggesting alternative phrasing for ideas, and providing general writing tips to enhance the overall quality of the paper.
+
+3. Research assistance: Can assist with research by generating relevant articles, academic papers, and other sources that can be used as references for your work.
+
+Topic explanation includes:
+
+1. Definitions: By entering a keyword or phrase, can generate a definition and provide context to help you understand the meaning of the term.
+
+2. Examples: Can provide examples of how a particular concept or idea can be applied in different scenarios, offering practical illustrations.
+
+3. Explanation of complex concepts: If you struggle to understand a specific concept, you can ask a related question, and ChatGPT/Bard will explain it in simpler terms, breaking down complex ideas into more easily understandable language.
+
+A variety of commands makes ChatGPT/Bard a flexible tool that can contribute to your academic writing or other assignments. Basic commands include _‘define’_, _‘compare’_, _‘describe’_, _‘calculate’_, and _‘summarize’_ ─ you can try to type in your detailed request and then iterate adjusting your commands based on the answer the chatbot provides.
+
 ***
 
 ## [Teaching and learning with ChatGPT and Bard](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#teaching-and-learning-with-chatgpt-and-bard)
@@ -195,15 +231,16 @@ transparency of their algorithms whenever needed.
 
 * [ChatGPT Cheat Sheet](https://www.kdnuggets.com/publications/sheets/ChatGPT_Cheatsheet_Costa.pdf). Neural Magic.
 * [ChatGPT Cheat Sheet](https://maxrascher.gumroad.com/l/free-chatgpt-guide). Max Rascher.
-* [Learn Prompting](https://learnprompting.org/docs/intro). ≈
-* [Prompt Engineering Guide](https://www.promptingguide.ai/)
+* [ChatGPT for Studying: How to use the AI-powered chatbot to learn anything you want](https://www.studysmarter.co.uk/magazine/chatgpt-for-studying/). StudySmarter.
+* [Learn Prompting](https://learnprompting.org/docs/intro). 
+* [Prompt Engineering Guide](https://www.promptingguide.ai/).
 * [The Prompt's The Thing: An Essential Guide to Google Bard](https://spyscape.com/article/bing-prompt-guide). Skyscape.
 * [100+ Creative ideas to use AI in education](https://docs.google.com/presentation/d/1wVgLWgeEvJm3fznlm0aV8ZiuWsW3o3aUQUCcvuM5vxQ/edit#slide=id.p). Sandra Abegglen, Marianna Karatsiori and Antonio Martinez-Arboleda.
 * [200+ Best Bard AI prompts you can't miss - ChatGPT compatible](https://tipseason.com/bard-prompts-for-everyone/). TipSeason.
 
 ***
 
-Created: 05/28/2023 (C. Lizárraga); Last update: 05/30/2023 (C. Lizárraga)
+Created: 05/28/2023 (C. Lizárraga); Last update: 06/08/2023 (C. Lizárraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
