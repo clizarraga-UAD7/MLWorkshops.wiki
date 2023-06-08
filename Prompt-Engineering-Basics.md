@@ -79,6 +79,7 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 | Size | 	`-s` or `--size`  |	Specifies the maximum number of characters in the output |
 | Temperature |	`-t` or `--temperature`	| Control the creativity of output. The higher the temperature will result in more creative output (maybe less coherent). The temperature can be any value between 0 and 1 (default may be 0.5) |
 
+## Some prompt examples
 
 | Prompt examples |
 | :-- |
@@ -123,21 +124,23 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 | Vocabulary building  | `What does 'aimer' mean in French and what is the antonym?` |
 | Conversation practice | `Engage me in a conversation in French (I'm a beginner)` |
 
-ChatGPT and Bard used in Academic & essay writing can help you in:
+## ChatGPT and Bard used in academic and essay writing
 
-1. Summarization: Can provide brief overviews of lengthy articles, helping to summarize their content.
+Both ChatGPT/Bard can help you in the following tasks:
 
-2. Feedback on essays: Can offer feedback on drafts of academic papers by highlighting areas that need improvement, suggesting alternative phrasing for ideas, and providing general writing tips to enhance the overall quality of the paper.
+1. _Summarization_: Can provide brief overviews of lengthy articles, helping to summarize their content.
 
-3. Research assistance: Can assist with research by generating relevant articles, academic papers, and other sources that can be used as references for your work.
+2. _Feedback on essays_: Can offer feedback on drafts of academic papers by highlighting areas that need improvement, suggesting alternative phrasing for ideas, and providing general writing tips to enhance the overall quality of the paper.
+
+3. _Research assistance_: Can assist with research by generating relevant articles, academic papers, and other sources that can be used as references for your work.
 
 Topic explanation includes:
 
-1. Definitions: By entering a keyword or phrase, can generate a definition and provide context to help you understand the meaning of the term.
+1. _Definitions_: By entering a keyword or phrase, can generate a definition and provide context to help you understand the meaning of the term.
 
-2. Examples: Can provide examples of how a particular concept or idea can be applied in different scenarios, offering practical illustrations.
+2. _Examples_: Can provide examples of how a particular concept or idea can be applied in different scenarios, offering practical illustrations.
 
-3. Explanation of complex concepts: If you struggle to understand a specific concept, you can ask a related question, and ChatGPT/Bard will explain it in simpler terms, breaking down complex ideas into more easily understandable language.
+3. _Explanation of complex concepts_: If you struggle to understand a specific concept, you can ask a related question, and ChatGPT/Bard will explain it in simpler terms, breaking down complex ideas into more easily understandable language.
 
 A variety of commands makes ChatGPT/Bard a flexible tool that can contribute to your academic writing or other assignments. Basic commands include _‘define’_, _‘compare’_, _‘describe’_, _‘calculate’_, and _‘summarize’_ ─ you can try to type in your detailed request and then iterate adjusting your commands based on the answer the chatbot provides.
 
