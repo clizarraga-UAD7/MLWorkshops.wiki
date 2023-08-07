@@ -6,8 +6,9 @@
 
 ## LLMs
 
+* [Claude AI](https://claude.ai/login)
 * [Google Bard AI](https://bard.google.com/)
-* [Hugginface](https://huggingface.co/)
+* [Huggingface](https://huggingface.co/)
 * [Microsoft Bing + GPT4](https://www.bing.com/)
 * [Openai GPT3.5, GPT4](https://chat.openai.com/)
 
@@ -31,7 +32,7 @@
 ***
 
 
-Created: 5/25/2023; Updated: 5/25/2023
+Created: 5/25/2023; Updated: 08/06/2023
 
 Carlos Lizárraga
 
