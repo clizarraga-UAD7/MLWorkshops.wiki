@@ -24,19 +24,27 @@ Some of the most common supervised learning algorithms include:
 
 <img src="https://i.vas3k.blog/7w5.jpg" width=480>
 
+(Image credit: [Vas3k's Blog](https://vas3k.com/blog/machine_learning/))
+
 * [Logistic regression](https://en.wikipedia.org/wiki/Logistic_regression): Is a [statistical model](https://en.wikipedia.org/wiki/Statistical_model) algorithm that models the [probability](https://en.wikipedia.org/wiki/Probability) of a categorical value event based on a set of input values ([Classification](https://en.wikipedia.org/wiki/Statistical_classification)).
 * [Decision trees](https://en.wikipedia.org/wiki/Decision_tree_learning): A more powerful algorithm that can be used to classify or predict both continuous and categorical values.
 
 <img src="https://i.vas3k.blog/7w3.jpg" width=480>
+
+(Image credit: [Vas3k's Blog](https://vas3k.com/blog/machine_learning/))
 
 * [Random Forest](https://en.wikipedia.org/wiki/Random_forest): Also known as random decision forests, is an [ensemble learning method](https://en.wikipedia.org/wiki/Ensemble_learning) for classification and regression.  
 * [Support vector machines (SVMs)](https://en.wikipedia.org/wiki/Support_vector_machine): SVMs is a versatile and robust algorithm that can be used for both classification and regression tasks.
 
 <img src="https://i.vas3k.blog/7w4.jpg" width=480>
 
+(Image credit: [Vas3k's Blog](https://vas3k.com/blog/machine_learning/))
+
 * [Naive Bayes classifier](https://en.wikipedia.org/wiki/Naive_Bayes_classifier): A simple but effective algorithm for classification tasks.
 
 <img src="https://i.vas3k.blog/7w2.jpg" width=480>
+
+(Image credit: [Vas3k's Blog](https://vas3k.com/blog/machine_learning/))
 
 * [k-Nearest Neighbors](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm): Is an algorithm used in both classification and regression tasks. 
 * [Artificial Neural Networks](https://en.wikipedia.org/wiki/Artificial_neural_network): Is an interconnected group of nodes, inspired by a simplification of neurons in a brain. They are widely used in classification of images for example.
@@ -56,9 +64,13 @@ Some of the most common unsupervised learning algorithms include:
 
 <img src="https://i.vas3k.blog/7w6.jpg" width=480>
 
+(Image credit: [Vas3k's Blog](https://vas3k.com/blog/machine_learning/))
+
 * [Latent Semantic Analysis](https://en.wikipedia.org/wiki/Latent_semantic_analysis),  is a natural language processing method that analyzes relationships between a set of documents and the terms contained within.
 
 <img src="https://i.vas3k.blog/7w7.jpg" width=480>
+
+(Image credit: [Vas3k's Blog](https://vas3k.com/blog/machine_learning/))
 
 * [Hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering): Hierarchical [clustering](https://en.wikipedia.org/wiki/Cluster_analysis) is an algorithm that creates a hierarchy of clusters.
 * [Gaussian mixture models (GMMs)](https://en.wikipedia.org/wiki/Mixture_model): GMMs are a probabilistic model that can be used to cluster data.
@@ -85,13 +97,19 @@ There are many other machine learning algorithms that do not fit neatly into the
 
 <img src="https://i.vas3k.blog/7wd.jpg" width=480>
 
+(Image credit: [Vas3k's Blog](https://vas3k.com/blog/machine_learning/))
+
    * [Boosting](https://en.wikipedia.org/wiki/Ensemble_learning#Boosting). Boosting involves training successive models by emphasizing training data misclassified by previously learned models.
 
 <img src="https://i.vas3k.blog/7we.jpg" width=480>
 
+(Image credit: [Vas3k's Blog](https://vas3k.com/blog/machine_learning/))
+
    * [Voting](https://en.wikipedia.org/wiki/Ensemble_learning#Voting). Used to construct a compound algorithm from a pool of prediction algorithms.
 
 <img src="https://i.vas3k.blog/7wb.jpg" width=480>
+
+(Image credit: [Vas3k's Blog](https://vas3k.com/blog/machine_learning/))
 
 * [Dimensionality reduction](https://en.wikipedia.org/wiki/Dimensionality_reduction): It is the transformation of data from a high-dimensional space into a low-dimensional space so that the low-dimensional representation retains some meaningful properties of the original data. Examples of these types of algorithms are:
   * [Principal Component Analysis (PCA)](https://en.wikipedia.org/wiki/Principal_component_analysis). It is a statistical technique for reducing the dimensionality of a dataset. It is accomplished by transforming the data into a new [coordinate system](https://en.wikipedia.org/wiki/Coordinate_system), that preserves most of the variability of the original data.
