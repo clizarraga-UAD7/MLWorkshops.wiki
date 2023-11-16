@@ -79,17 +79,23 @@ Some of the most common reinforcement learning algorithms include:
 
 There are many other machine learning algorithms that do not fit neatly into the categories of supervised learning, unsupervised learning, or reinforcement learning. Some of these algorithms include:
 
-* [Semi-supervised Learning or Weak Supervision](https://en.wikipedia.org/wiki/Weak_supervision#Semi-supervised_learning): These type of algorithms combine a small amount of [labeled data](https://en.wikipedia.org/wiki/Labeled_data) with a large amount of unlabeled data during training. An example of these type of algorithms is the [Label propagation algorithm](https://en.wikipedia.org/wiki/Label_propagation_algorithm).
-* [Ensemble Learning](https://en.wikipedia.org/wiki/Ensemble_learning): A concrete set of learning algorithms are used to obtain a better prediction performance. Some common types of ensembles are:
-   * [Bootstrap aggregating (bagging)](https://en.wikipedia.org/wiki/Ensemble_learning#Bootstrap_aggregating_(bagging)). Bootstrap aggregation (bagging) involves training an ensemble on bootstrapped data sets. A bootstrapped set is created by selecting from original training data set with replacement.
-   * [Boosting](https://en.wikipedia.org/wiki/Ensemble_learning#Boosting). Boosting involves training successively models by emphasizing training data mis-classified by previously learned models.
+* [Semi-supervised Learning or Weak Supervision](https://en.wikipedia.org/wiki/Weak_supervision#Semi-supervised_learning): These type of algorithms combine a small amount of [labeled data](https://en.wikipedia.org/wiki/Labeled_data) with a large amount of unlabeled data during training. An example of these types of algorithms is the [Label propagation algorithm](https://en.wikipedia.org/wiki/Label_propagation_algorithm).
+* [Ensemble Learning](https://en.wikipedia.org/wiki/Ensemble_learning): A concrete set of learning algorithms is used to obtain better prediction performance. Some common types of ensembles are:
+   * [Bootstrap aggregating (bagging)](https://en.wikipedia.org/wiki/Ensemble_learning#Bootstrap_aggregating_(bagging)). Bootstrap aggregation (bagging) involves training an ensemble on bootstrapped data sets. A bootstrapped set is created by selecting from the original training data set with replacement.
+
+<img src="https://i.vas3k.blog/7wd.jpg" width=480>
+
+   * [Boosting](https://en.wikipedia.org/wiki/Ensemble_learning#Boosting). Boosting involves training successive models by emphasizing training data misclassified by previously learned models.
+
+<img src="https://i.vas3k.blog/7we.jpg" width=480>
+
    * [Voting](https://en.wikipedia.org/wiki/Ensemble_learning#Voting). Used to construct a compound algorithm from a pool of prediction algorithms.
 
 <img src="https://i.vas3k.blog/7wb.jpg" width=480>
 
 * [Dimensionality reduction](https://en.wikipedia.org/wiki/Dimensionality_reduction): It is the transformation of data from a high-dimensional space into a low-dimensional space so that the low-dimensional representation retains some meaningful properties of the original data. Examples of these types of algorithms are:
   * [Principal Component Analysis (PCA)](https://en.wikipedia.org/wiki/Principal_component_analysis). It is a statistical technique for reducing the dimensionality of a dataset. It is accomplished by transforming the data into a new [coordinate system](https://en.wikipedia.org/wiki/Coordinate_system), that preserves most of the variability of the original data.
-  * [Linear Discriminant Analysis](https://en.wikipedia.org/wiki/Linear_discriminant_analysis). It is very closely related to the PCA, since it looks for linear combinations of variables which best explain the original data.
+  * [Linear Discriminant Analysis](https://en.wikipedia.org/wiki/Linear_discriminant_analysis). It is very closely related to the PCA, since it looks for linear combinations of variables that best explain the original data.
   * [t-distributed Stochastic Neighbor Embedding (t-SNE)](https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding). It is a statistical method for visualizing high-dimensional data in a low-dimensional space of two or three dimensions. 
 * [Natural language processing (NLP) algorithms](https://en.wikipedia.org/wiki/Natural_language_processing): NLP algorithms are used to process and understand [natural language](https://en.wikipedia.org/wiki/Natural_language).
 * [Computer vision algorithms](https://en.wikipedia.org/wiki/Computer_vision): Computer vision algorithms are used to [acquire](https://en.wikipedia.org/wiki/Image_sensor), [process](https://en.wikipedia.org/wiki/Digital_image_processing), [analyze](https://en.wikipedia.org/wiki/Image_analysis) and understand digital images and videos, to extract high-dimensional data from the real world in order to produce numerical or symbolic information in the form of decisions. 
