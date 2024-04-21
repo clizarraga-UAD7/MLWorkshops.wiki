@@ -83,7 +83,7 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 
 | Prompt examples |
 | :-- |
-| `Tell me something I don't know! --size 50 --temperature 0.1 --category factual` |
+| Tell me something I don't know! `--size 50 --temperature 0.1 --category factual` |
 | `Tell me something I don't know! --size 50 --temperature 1 --category fun` |
 | `Create a lesson plan for a {grade level} class that incorporates {specific topic or skill} and engages students through {specific teaching method or activity}` |
 | `Create a curriculum map for a {grade level} class that aligns with state standards and includes {specific topic or theme}` |
