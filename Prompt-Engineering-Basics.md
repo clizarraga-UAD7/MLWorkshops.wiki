@@ -46,10 +46,10 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 | :-- | :-- |
 | **NLP** |  |	
 | Text generation |	Write a ... |
-| Summarization	| Summarize this text: ... |
-| Open question answering |	(How/Who/What/Where/When/Why) did ... |
-| Paraphrase |	Rewrite this text: ... |
-| Machine translation |	Translate this text into _Language_ : ... |
+| Summarization	| "Summarize this text: ..." |
+| Open question answering |	"(How/Who/What/Where/When/Why) did ..." |
+| Paraphrase |	"Rewrite this text: ..." |
+| Machine translation |	"Translate this text into (Language) : ..." |
 | **Structured output styles** |	|
 | Lists	| Give a list of _number_ _object names_ |
 | Numbered lists | 	Give a numbered list of _number_ _object names_ |
