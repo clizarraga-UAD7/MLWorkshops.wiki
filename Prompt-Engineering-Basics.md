@@ -23,7 +23,7 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 
 ## [Brief ChatGPT/Bard Cheat Sheet](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#brief-chatgptbard-cheat-sheet)
 
-OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google.com/), have some similarities LLMs, but have inner differences, but accept same syntax.
+OpenAI [ChatGPT](https://chat.openai.com/), Google [Gemini](https://gemini.google.com/), Anthropic [Claude](https://claude.ai/) have some similarities LLMs, but have inner differences, but accept same syntax.
 
 | Type of prompts | 	Writing styles	| Role Playing: "Act as X" |
 | :--: | :--: | :--: |
@@ -44,7 +44,7 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 
 | Task |	Prompt example |
 | :-- | :-- |
-| **NLP** |  |	
+| **Natural Language Processing** |  |	
 | Text generation |	"Write a ..." |
 | Summarization	| "Summarize this text: ..." |
 | Open question answering |	"(How/Who/What/Where/When/Why) did ..." |
@@ -83,7 +83,7 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 | Prompt examples |
 | :-- |
 | Tell me something I don't know! ` --size 50 --temperature 0.1 --category factual` |
-| Tell me something I don't know! `  --size 50 --temperature 1.0 --category fun` |
+| Tell me something I don't know! `  --size 50 --temperature 1.0 --category fun --language French` |
 | Create a lesson plan for a {grade level} class that incorporates {specific topic or skill} and engages students through {specific teaching method or activity} |
 | Create a curriculum map for a {grade level} class that aligns with state standards and includes {specific topic or theme} |
 | Design a feedback system for {specific type of assignment} that provides constructive feedback to {grade level} students and promotes {specific learning outcome or skill} |
@@ -242,7 +242,7 @@ transparency of their algorithms whenever needed.
 
 ***
 
-Created: 05/28/2023 (C. Lizárraga); Last update: 06/08/2023 (C. Lizárraga)
+Created: 05/28/2023 (C. Lizárraga); Last update: 04/21/2024 (C. Lizárraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
