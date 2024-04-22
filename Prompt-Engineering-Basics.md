@@ -190,7 +190,7 @@ A variety of commands makes ChatGPT/Bard a flexible tool that can contribute to 
 
 ## Teaching and learning with ChatGPT, Gemini and Claude
 
-[ChatGPT](https://chat.openai.com/) and [Bard](https://bard.google.com/) can improve teaching and learning processes by generating and
+[ChatGPT](https://chat.openai.com/), [Gemini](https://gemini.google.com/), and [Claude](https://claude.ai) can improve teaching and learning processes by generating and
  assessing information, and can be used as a standalone tool or 
 integrated into other systems. It can perform simple or technical tasks 
 and examples show how it can augment teaching and learning.
