@@ -45,14 +45,14 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 | Task |	Prompt example |
 | :-- | :-- |
 | **NLP** |  |	
-| Text generation |	Write a ... |
+| Text generation |	"Write a ..." |
 | Summarization	| "Summarize this text: ..." |
 | Open question answering |	"(How/Who/What/Where/When/Why) did ..." |
 | Paraphrase |	"Rewrite this text: ..." |
 | Machine translation |	"Translate this text into _Language_ : ..." |
 | **Structured output styles** |	|
-| List	| "Give a list of _number_ _object names_" |
-| Numbered lists | 	"Give a numbered list of _number_ _object names_" |
+| List of objects	| "Give a list of _quantity_ _object names_" |
+| Numbered lists | 	"Give a numbered list of _quantity_ _object names_" |
 | Create Tables |	"Create a table from this list: ..." |
 | **Unstructured output styles** | |	
 | Narrative modes (1st, 2nd or in 3rd person) |	"Write a paragraph on how to _verb_ _something_ in first person" |
