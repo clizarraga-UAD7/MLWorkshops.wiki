@@ -49,24 +49,23 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 | Summarization	| "Summarize this text: ..." |
 | Open question answering |	"(How/Who/What/Where/When/Why) did ..." |
 | Paraphrase |	"Rewrite this text: ..." |
-| Machine translation |	"Translate this text into (Language) : ..." |
+| Machine translation |	"Translate this text into _Language_ : ..." |
 | **Structured output styles** |	|
-| Lists	| Give a list of _number_ _object names_ |
-| Numbered lists | 	Give a numbered list of _number_ _object names_ |
-| Headings and subheadings |	Convert this text into headings and subheadings: ... |
-| Tables |	Create a table from this list: ... |
+| List	| "Give a list of _number_ _object names_" |
+| Numbered lists | 	"Give a numbered list of _number_ _object names_" |
+| Create Tables |	"Create a table from this list: ..." |
 | **Unstructured output styles** | |	
-| Narrative modes (1st, 2nd or in 3rd person) |	Write a paragraph on how to _verb_ _something_ in 1st person |
-| Formal |	Write a paragraph on _topic_ in a formal style |
-| Informal |	Write a paragraph on _topic_ in an informal style |
-| Personas |	Write a paragraph on _topic_ in the style of _persona_ |
+| Narrative modes (1st, 2nd or in 3rd person) |	"Write a paragraph on how to _verb_ _something_ in first person" |
+| Formal |	"Write a paragraph on _topic_ in a formal style" |
+| Informal |	"Write a paragraph on _topic_ in an informal style" |
+| Personas |	"Write a paragraph on _topic_ in the style of _persona_" |
 | **Media types** | |	
-| Write social media posts |	Write a tweet on _topic_ |
-| Write blogs |	Write a blog on _topic_ |
-| Write Emails	| Write an email on _topic_ to _audience_ |
-| Write poems |	Write a poem about _description topic_ |
-| Write songs |	Write a _type of song_ about _desired topic_ and show guitar chords |
-| Write Resumes / Cover Letters	| Write a _job position_ resume |
+| Write social media posts |	"Write a tweet on _topic_" |
+| Write blogs |	"Write a blog on _topic_" |
+| Write Emails	| "Write an email on _topic_ to _audience_" |
+| Write poems |	"Write a poem about _description topic_" |
+| Write songs |	"Write a _type of song_ about _desired topic_ and show guitar chords" |
+| Write Resumes / Cover Letters	| "Write a _job position_ resume" |
 
 ## [Model parameters tuning](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics#model-parameters-tuning)
 
@@ -83,46 +82,46 @@ OpenAI [ChatGPT](https://chat.openai.com/) and Google [Bard](https://bard.google
 
 | Prompt examples |
 | :-- |
-| Tell me something I don't know! `--size 50 --temperature 0.1 --category factual` |
-| `Tell me something I don't know! --size 50 --temperature 1 --category fun` |
-| `Create a lesson plan for a {grade level} class that incorporates {specific topic or skill} and engages students through {specific teaching method or activity}` |
-| `Create a curriculum map for a {grade level} class that aligns with state standards and includes {specific topic or theme}` |
-| `Design a feedback system for {specific type of assignment} that provides constructive feedback to {grade level} students and promotes {specific learning outcome or skill}` |
-| `Create a study plan for a {specific subject} exam that includes {specific review materials or strategies} and identifies potential areas of weakness to focus on` |
-| `Develop a classroom management plan that addresses common student behavior challenges such as {specific challenge} and outlines specific strategies for addressing them` |
-| `Design an assessment or feedback tool that helps {grade level} students track their progress and identify areas for improvement in {specific subject}` |
-| `Create a plan for differentiated instruction for a {grade level} class that includes {specific learning style or ability} students` |
-| `Design a technology-integrated lesson plan that enhances student learning and engagement in {specific subject}` |
-| `Develop a professional development plan for improving {specific teaching skill or technique} in {specific subject}` |
-| `Design a classroom environment that promotes positive behavior and learning, including {specific visual or interactive elements}` |
-| `Design a project-based learning activity that encourages {grade level} students to apply {specific subject} concepts in a real-world context` |
-| `Develop a plan for fostering a positive and inclusive classroom culture, including {specific activities or discussions}` |
-| `Create an assessment and grading policy that aligns with state standards and promotes {specific learning outcome or skill}` |
-| `Design a plan for building positive relationships with {grade level} students, including {specific strategies for rapport-building}` |
-| `Create a lesson plan that encourages {grade level} students to work collaboratively on a {specific project or assignment}` |
-| `Develop a plan for learning centers that align with state standards and promote {specific skill or concept} in {specific subject}` |
-| `Design a scaffolding plan for {grade level} students who struggle with {specific subject} concepts, including {specific strategies for support and reinforcement}` |
-| `Create a lesson plan that incorporates {specific student interest or need} and promotes student ownership of learning in {specific subject}` |
-| `Develop a plan for regular self-reflection on teaching practices and identification of areas for improvement` |
-| `Create a plan for assessing student learning that includes {specific formative and summative assessments}` |
+| Tell me something I don't know! ` --size 50 --temperature 0.1 --category factual` |
+| Tell me something I don't know! `  --size 50 --temperature 1.0 --category fun` |
+| Create a lesson plan for a {grade level} class that incorporates {specific topic or skill} and engages students through {specific teaching method or activity} |
+| Create a curriculum map for a {grade level} class that aligns with state standards and includes {specific topic or theme} |
+| Design a feedback system for {specific type of assignment} that provides constructive feedback to {grade level} students and promotes {specific learning outcome or skill} |
+| Create a study plan for a {specific subject} exam that includes {specific review materials or strategies} and identifies potential areas of weakness to focus on |
+| Develop a classroom management plan that addresses common student behavior challenges such as {specific challenge} and outlines specific strategies for addressing them |
+| Design an assessment or feedback tool that helps {grade level} students track their progress and identify areas for improvement in {specific subject} |
+| Create a plan for differentiated instruction for a {grade level} class that includes {specific learning style or ability} students |
+| Design a technology-integrated lesson plan that enhances student learning and engagement in {specific subject} |
+| Develop a professional development plan for improving {specific teaching skill or technique} in {specific subject} |
+| Design a classroom environment that promotes positive behavior and learning, including {specific visual or interactive elements} |
+| Design a project-based learning activity that encourages {grade level} students to apply {specific subject} concepts in a real-world context |
+| Develop a plan for fostering a positive and inclusive classroom culture, including {specific activities or discussions} |
+| Create an assessment and grading policy that aligns with state standards and promotes {specific learning outcome or skill} |
+| Design a plan for building positive relationships with {grade level} students, including {specific strategies for rapport-building} |
+| Create a lesson plan that encourages {grade level} students to work collaboratively on a {specific project or assignment} |
+| Develop a plan for learning centers that align with state standards and promote {specific skill or concept} in {specific subject} |
+| Design a scaffolding plan for {grade level} students who struggle with {specific subject} concepts, including {specific strategies for support and reinforcement} |
+| Create a lesson plan that incorporates {specific student interest or need} and promotes student ownership of learning in {specific subject} |
+| Develop a plan for regular self-reflection on teaching practices and identification of areas for improvement |
+| Create a plan for assessing student learning that includes {specific formative and summative assessments} |
 
 ### Using ChatGPT/Bard as a Study Buddy
 
 | Type | Prompt example |
 | :-- | :-- |
 | **Exam preparation** | |
-| Generate questions | `Generate practice questions on this: {paste material or give topic}` |
-| Multiple-choice questions | `Generate multiple choice questions on this: {paste material or give topic}` |
-| Create flashcards | `Create flashcards on this topic for me: {paste material or give topic}` | 
-| Improve text/explanation | `How can the following text/explanation about {topic} be improved?: {paste text}` | 
-| Mnemonics | `Help me remember the 5 most common fact/properties about {topic}` |
-| Historical or factual events | `Help me memorize US History` |
+| Generate questions | Generate practice questions on this: {paste material or give topic} |
+| Multiple-choice questions | Generate multiple choice questions on this: {paste material or give topic} |
+| Create flashcards | Create flashcards on this topic for me: {paste material or give topic} | 
+| Improve text/explanation | How can the following text/explanation about {topic} be improved?: {paste text} | 
+| Mnemonics | Help me remember the 5 most common fact/properties about {topic} |
+| Historical or factual events | Help me memorize 20 century History |
 | **Formulas and equations assistance** | | 
-| Step-by-step instructions | `Find the derivative of f(x) = 3x^3 + 2x^2 + 1` | 
-| Concepts clarification | `Clarify the concept for the equation: Find the derivative of f(x) = 3x^3 + 2x^2 + 1` | 
+| Step-by-step instructions | Find the derivative of f(x) = 3x^3 + 2x^2 + 1 | 
+| Concepts clarification | Clarify the concept for the equation: Find the derivative of f(x) = 3x^3 + 2x^2 + 1 | 
 | **Language learning** | |
-| Vocabulary building  | `What does 'aimer' mean in French and what is the antonym?` |
-| Conversation practice | `Engage me in a conversation in French (I'm a beginner)` |
+| Vocabulary building  | What does 'aimer' mean in French and what is the antonym? |
+| Conversation practice | Engage me in a conversation in French (I'm a beginner) |
 
 ## ChatGPT and Bard used in academic and essay writing
 
