@@ -26,7 +26,7 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 
 Most chatbots models like OpenAI [ChatGPT](https://chat.openai.com/), Google [Gemini](https://gemini.google.com/), and Anthropic [Claude](https://claude.ai/) have some similarities, but have inner differences, but accept same syntax.
 
-| Type of prompting | 	Writing styles	| Role Playing: "Act as X" |
+| Type of prompt | 	Writing styles	| Role Playing: "Act as X" |
 | :--: | :--: | :--: |
 | Binary | Academic | Agricultural Engineer |
 | Comparative |	Confrontational	| Bill Gates |
@@ -43,7 +43,7 @@ Most chatbots models like OpenAI [ChatGPT](https://chat.openai.com/), Google [Ge
 
 ## Other type of ChatGPT/Gemini/Claude tasks
 
-| Task |	Prompting example |
+| Task |	Prompt example |
 | :-- | :-- |
 | **Natural Language Processing** |  |	
 | Text generation |	"Write a ..." |
@@ -96,18 +96,18 @@ Here there are applications of eight distinct prompt techniques to interact with
 **Prompt**: "In learning theory in education, there are many theories like Behaviorism, Cognitivism, Connectivism, Constructivism, Humanism and others. What are the key differences from each other and what goals or objectives share in common?"  
 
 
-4. **Chain-of-Thought Prompting**: In this method, the AI is asked to outline its thought process step by step. This is particularly beneficial for complex reasoning tasks.
+4. **Chain-of-Thought Prompt**: In this method, the AI is asked to outline its thought process step by step. This is particularly beneficial for complex reasoning tasks.
 
 **Prompt**: "Describe the step-by-step process of developing a learning objective in Bloom's Taxonomy, from determining the level of complexity of thinking, to writing the objective."
 
 
-5. **Iterative Prompting**: This process entails refining your prompt based on the responses you receive, gradually guiding the AI towards the desired answer or style of answer.
+5. **Iterative Prompt**: This process entails refining your prompt based on the responses you receive, gradually guiding the AI towards the desired answer or style of answer.
 
 **Prompt 1**: "What are the latest developments in learning theories?"
 
 **Prompt 2**: "Can you give more details on the Cognitive Load Theory and ways to optimize learning?"
 
-6. **Negative Prompting**: In this approach, you instruct the AI on what not to do. For example, you may specify that you don't want a certain type of content in the response.
+6. **Negative Prompt**: In this approach, you instruct the AI on what not to do. For example, you may specify that you don't want a certain type of content in the response.
 
 **Prompt**: "Are there other theories on multiple intelligences beside Gardner's theory?"
 
