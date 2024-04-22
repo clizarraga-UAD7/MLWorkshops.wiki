@@ -1,11 +1,11 @@
 
-# Prompt Engineering Basics for Educators
+# Prompting Engineering Basics for Educators
 
 <img src="https://images.unsplash.com/photo-1655721530791-59f5bbd64a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" width=640>
 
 (Image credit: [Google DeepMind](https://unsplash.com/photos/Uln4sEaUwGE), Unsplash)
 
-## What is Prompt Engineering? (or Instructions Engineering)
+## What is Prompting Engineering? (or Instructions Engineering)
 [Prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering) is the process of designing effective prompts to obtain desired responses from [large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model). LLMs are [statistical models](https://en.wikipedia.org/wiki/Statistical_model) trained on massive [datasets](https://en.wikipedia.org/wiki/Data_set) of 
 [text](https://en.wikipedia.org/wiki/Text_corpus) and [code](https://en.wikipedia.org/wiki/Computer_program).
 
@@ -25,7 +25,7 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 
 Most chatbots models like OpenAI [ChatGPT](https://chat.openai.com/), Google [Gemini](https://gemini.google.com/), and Anthropic [Claude](https://claude.ai/) have some similarities, but have inner differences, but accept same syntax.
 
-| Type of prompts | 	Writing styles	| Role Playing: "Act as X" |
+| Type of prompting | 	Writing styles	| Role Playing: "Act as X" |
 | :--: | :--: | :--: |
 | Binary | Academic | Agricultural Engineer |
 | Comparative |	Confrontational	| Bill Gates |
@@ -42,7 +42,7 @@ Most chatbots models like OpenAI [ChatGPT](https://chat.openai.com/), Google [Ge
 
 ## Other type of ChatGPT/Gemini/Claude tasks
 
-| Task |	Prompt example |
+| Task |	Prompting example |
 | :-- | :-- |
 | **Natural Language Processing** |  |	
 | Text generation |	"Write a ..." |
@@ -83,46 +83,46 @@ Here there are applications of eight distinct prompt techniques to interact with
 
 1. **Zero-Shot Learning**: This method involves assigning a task to the AI without providing any prior examples. The task is described in detail, assuming the AI has no previous knowledge of it.
 
-**Prompt**: "Explain what is a Learning Theory".
+**Prompt input**: "Explain what is a Learning Theory".
 
 
 2. **One-Shot Learning**: In this approach, a single example is provided along with the prompt. This aids the AI in understanding the expected context or format.
 
-**Prompt**: "In philosophy of science, scientific knowledge is constructed by the scientific community, which seeks to measure and build models of the natural world. Explain the role of constructivism in philosophy of science".
+**Prompt input**: "In philosophy of science, scientific knowledge is constructed by the scientific community, which seeks to measure and build models of the natural world. Explain the role of constructivism in philosophy of science".
 
 3. **Few-Shot Learning**: This strategy involves providing a few examples (typically 2–5) to help the AI comprehend the pattern or style of response you're seeking.
 
-**Prompt**: "In learning theory in education, there are many theories like Behaviorism, Cognitivism, Connectivism, Constructivism, Humanism and others. What are the key differences from each other and what goals or objectives share in common?"  
+**Prompt input**: "In learning theory in education, there are many theories like Behaviorism, Cognitivism, Connectivism, Constructivism, Humanism and others. What are the key differences from each other and what goals or objectives share in common?"  
 
 
 4. **Chain-of-Thought Prompting**: In this method, the AI is asked to outline its thought process step by step. This is particularly beneficial for complex reasoning tasks.
 
-**Prompt**: "Describe the step-by-step process of developing a learning objective in Bloom's Taxonomy, from determining the level of complexity of thinking, to writing the objective."
+**Prompt input**: "Describe the step-by-step process of developing a learning objective in Bloom's Taxonomy, from determining the level of complexity of thinking, to writing the objective."
 
 
 5. **Iterative Prompting**: This process entails refining your prompt based on the responses you receive, gradually guiding the AI towards the desired answer or style of answer.
 
-**Prompt 1**: "What are the latest developments in learning theories?"
+**Prompt 1 input**: "What are the latest developments in learning theories?"
 
-**Prompt 2**: "Can you give more details on the Cognitive Load Theory and ways to optimize learning?"
+**Prompt 2 input**: "Can you give more details on the Cognitive Load Theory and ways to optimize learning?"
 
 6. **Negative Prompting**: In this approach, you instruct the AI on what not to do. For example, you may specify that you don't want a certain type of content in the response.
 
-**Prompt**: "Are there other theories on multiple intelligences beside Gardner's theory?"
+**Prompt input**: "Are there other theories on multiple intelligences beside Gardner's theory?"
 
 7. **Hybrid Prompting**: This method combines different strategies, such as few-shot with chain-of-thought, to obtain more precise or creative outputs.
 
-**Prompt**: "Bloom's taxonomy is very useful in learning processes in school environments. Describe how it can be combined in learning processes based on skill development in training courses."
+**Prompt input**: "Bloom's taxonomy is very useful in learning processes in school environments. Describe how it can be combined in learning processes based on skill development in training courses."
 
 8. **Prompt Chaining**: This involves breaking down a complex task into smaller prompts and stringing the responses together to create a final answer.
 
-**Prompt 1**: "List some examples of forms of evaluation in learning processes."
+**Prompt 1 input**: "List some examples of forms of evaluation in learning processes."
 
-**Prompt 2**: "How does peer reviews in formative assessments and mention a few different practical  ways to implement these?."
+**Prompt 2 input**: "How does peer reviews in formative assessments and mention a few different practical  ways to implement these?."
 
 ## More prompt examples
 
-| Prompt or Instruction examples |
+| Prompt input examples |
 | :-- |
 | Tell me something I don't know! ` --size 50 --temperature 0.1 --category factual --answers 3` |
 | Tell me something I don't know! `  --size 50 --temperature 1.0 --category fun --language French` |
@@ -149,7 +149,7 @@ Here there are applications of eight distinct prompt techniques to interact with
 
 ### Using ChatGPT/Gemini/Claude as a Study Buddy
 
-| Type | Prompting or Instructions example |
+| Type | Prompt input examples |
 | :-- | :-- |
 | **Exam preparation** | |
 | Generate questions | Generate practice questions on this: {paste material or give topic} |
