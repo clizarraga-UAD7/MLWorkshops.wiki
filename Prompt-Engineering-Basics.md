@@ -26,7 +26,7 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 
 <img src="https://academicintegrity.ubc.ca/files/2023/05/ChatGPT-decision-flowchart.png" width=480>
 
-(Image credit: [ChatGPT and Artificial Intelligence in Higher Education](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf).UNESCO. 
+(Image credit: CC, [ChatGPT and Artificial Intelligence in Higher Education](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf).UNESCO.)
 
 ## Brief ChatGPT/Gemini/Claude Cheat Sheet
 
