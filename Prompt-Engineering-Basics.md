@@ -24,7 +24,7 @@ Prompt engineering is a crucial skill for effective use of LLMs. By crafting cle
 
 ## Is it safe to use ChatGPT or any other LLM system?
 
-<img src="https://academicintegrity.ubc.ca/files/2023/05/ChatGPT-decision-flowchart.png" width=480>
+<img src="https://academicintegrity.ubc.ca/files/2023/05/ChatGPT-decision-flowchart.png" width=640>
 
 (Image credit: CC, [ChatGPT and Artificial Intelligence in Higher Education](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf).UNESCO.)
 
