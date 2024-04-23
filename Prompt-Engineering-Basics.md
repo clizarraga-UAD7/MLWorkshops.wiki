@@ -22,6 +22,12 @@ There are several techniques for prompt engineering, including:
 
 Prompt engineering is a crucial skill for effective use of LLMs. By crafting clear and concise prompts tailored to the specific task at hand, you can ensure that LLMs generate accurate, informative, and creative responses.
 
+## Is it safe to use ChatGPT or any other LLM system?
+
+<img src="https://academicintegrity.ubc.ca/files/2023/05/ChatGPT-decision-flowchart.png" width=480>
+
+(Image credit: [ChatGPT and Artificial Intelligence in Higher Education](https://www.iesalc.unesco.org/wp-content/uploads/2023/04/ChatGPT-and-Artificial-Intelligence-in-higher-education-Quick-Start-guide_EN_FINAL.pdf).UNESCO. 
+
 ## Brief ChatGPT/Gemini/Claude Cheat Sheet
 
 Most chatbots models like OpenAI [ChatGPT](https://chat.openai.com/), Google [Gemini](https://gemini.google.com/), and Anthropic [Claude](https://claude.ai/) have some similarities, but have inner differences, but accept same syntax.
